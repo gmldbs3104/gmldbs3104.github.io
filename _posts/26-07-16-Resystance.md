@@ -1,5 +1,5 @@
 ---
-title: "[ICDE '26] Resystance: Unleashing Hidden Performance of Compaction in LSM-trees via eBPF"
+title: "[ICDE '26] Resystance: Unleashing Hidden Performance of Compaction in LSM-trees via eBPF 논문 리뷰"
 date: 2026-07-16
 categories: [LSM-tree, eBPF, io_uring]
 tags: [LSM-tree, eBPF, io_uring]
