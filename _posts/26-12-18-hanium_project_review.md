@@ -10,6 +10,8 @@ summary: "AI 손글씨 교정 플랫폼에서 백엔드를 맡으며 배운 것�
 <!-- 서론 -->
 2026년 한이음 드림업에서 팀 **두둥실**으로 **AI 손글씨 교정 플랫폼: 학습 효율성을 높이는 필기 혁명** 프로젝트를 진행했다. 3월에 선정되어 10월 30일까지 약 7개월 동안 진행했고, 나는 이 중에서 **백엔드**를 맡았다. 이 글에서는 프로젝트를 간단히 소개하고, 백엔드에서 한 일과 회고를 정리해본다.
 
+![AI 손글씨 교정 플랫폼 표지](/assets/images/hanium/cover.jpg)
+
 <!-- 본론 -->
 ## 1. 프로젝트 소개
 
@@ -26,6 +28,21 @@ summary: "AI 손글씨 교정 플랫폼에서 백엔드를 맡으며 배운 것�
 
 두 파이프라인은 입력부터 분석까지 완전히 독립적으로 동작하고, **피드백 생성과 데이터 저장 단계에서만 합류**하도록 설계했다. 분석 결과는 원본 위에 글자별 색상 박스(초록/빨강)로 표시되고, 누적된 기록은 학습 대시보드에서 기간별·모드별 통계로 볼 수 있다.
 
+![유즈케이스 다이어그램](/assets/images/hanium/usecase.jpg)
+*유즈케이스 다이어그램. 캔버스·이미지 파이프라인이 따로 흐르다가 피드백 생성과 저장 단계에서 만난다.*
+
+### 서비스 구성
+클라이언트 → API 게이트웨이 → 분석 파이프라인 → 교정 피드백 → 저장/동기화 → 학습 대시보드 순서로 흘러가는 구조다.
+
+<p align="center"><img src="/assets/images/hanium/architecture.jpg" alt="서비스 구성도" width="480"></p>
+
+*서비스 구성도 (제작설계서 기준)*
+
+### 화면
+![화면 설계 1](/assets/images/hanium/screens-1.jpg)
+![화면 설계 2](/assets/images/hanium/screens-2.jpg)
+*로그인, 메인, 한 글자 연습, 문장 쓰기, 나의 분석(대시보드), 카메라 모드, 마이페이지*
+
 ### 기술 스택
 - **Frontend**: Flutter, Riverpod, go_router
 - **Backend**: FastAPI(async), SQLAlchemy 2.0, PostgreSQL, Alembic, Redis, AWS S3, Firebase Authentication
@@ -33,6 +50,12 @@ summary: "AI 손글씨 교정 플랫폼에서 백엔드를 맡으며 배운 것�
 - **협업**: GitHub, Discord, Notion
 
 ## 2. 백엔드에서 한 일
+
+### DB 설계
+개발을 시작하기 전에 ERD부터 직접 설계했다. 유저, 캔버스·이미지 세션, 분석 결과 테이블과 함께 표준 획순(`stroke_standards`)·서체(`font_standards`) 같은 기준 데이터 테이블을 두었다.
+
+![ERD](/assets/images/hanium/erd.jpg)
+*설계 단계의 ERD. 개발하면서 `item_scores` 컬럼 추가 등 일부가 바뀌었다.*
 
 ### 인증
 - Firebase ID Token을 검증하고 유저를 upsert하는 인증 API를 만들었다.
