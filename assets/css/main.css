@@ -401,6 +401,7 @@ code, pre { font-family: var(--font-mono); font-size: 0.9em; }
   font-size: 0.9375rem;
   font-weight: 500;
   line-height: 1;
+  white-space: nowrap;   /* 버튼 글자는 항상 한 줄 */
   transition: background var(--transition), color var(--transition),
               border-color var(--transition), transform var(--transition);
 }
