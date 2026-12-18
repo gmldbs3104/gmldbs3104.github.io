@@ -12,7 +12,7 @@ GitHub Pages에 그대로 올릴 수 있습니다.
 ├── _config.yml                 # 사이트 정보·네비·히어로 문구·토픽 목록
 ├── Gemfile
 ├── index.html                  # 홈 (히어로 + 토픽 필터 + 최신 글 + 사이드바)
-├── blog.html                   # /blog/  논문 리뷰 외 글 (하위 탭: 공부·수업 / 프로젝트 / 테크 뉴스 / 회고·후기)
+├── blog.html                   # /blog/  논문 리뷰 외 글 (하위 탭: 공부·수업 / 프로젝트·회고 / 테크 뉴스 / 정보)
 ├── papers.html                 # /papers/  논문 리뷰 모음 (paper_review: true 인 글, 카테고리별)
 ├── about.md                    # /about/
 ├── contact.md                  # /contact/
@@ -101,9 +101,9 @@ popular: true              # 사이드바 Popular Content에 우선 노출
 | 글 종류 | front matter | 나오는 곳 |
 | --- | --- | --- |
 | 공부·수업 | `paper_review: false`, `categories: [study]` | Blog › 공부·수업 |
-| 프로젝트 | `paper_review: false`, `categories: [project]` | Blog › 프로젝트 |
+| 프로젝트·회고 | `paper_review: false`, `categories: [project]` | Blog › 프로젝트·회고 |
 | 테크 뉴스 | `paper_review: false`, `categories: [news]` | Blog › 테크 뉴스 |
-| 회고·후기 | `paper_review: false`, `categories: [retro]` | Blog › 회고·후기 |
+| 정보 | `paper_review: false`, `categories: [info]` | Blog › 정보 |
 | 논문 리뷰 | `paper_review: true`, `categories: [FDP]` 등 논문 주제 | Paper Review › 해당 카테고리 |
 
 - Blog 하위 탭 목록은 `_config.yml`의 `blog_sections`에서 바꿉니다. 한 줄 추가하면 탭이 하나 늘어납니다.
