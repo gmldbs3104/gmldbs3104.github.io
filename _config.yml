@@ -27,8 +27,6 @@ social:
 # 네비게이션
 # ---------------------------------------------------------------
 nav:
-  - title: "Category"
-    url: "/categories/"
   - title: "Blog"
     url: "/blog/"
   - title: "Paper Review"

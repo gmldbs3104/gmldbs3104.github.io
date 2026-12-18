@@ -731,7 +731,22 @@ code, pre { font-family: var(--font-mono); font-size: 0.9em; }
 .prose p,
 .prose li { color: #1A1A1A; }
 .prose li + li { margin-top: var(--sp-2); }
-.prose img { border-radius: var(--radius-md); margin-block: var(--sp-5); }
+.prose img {
+  border-radius: var(--radius-md);
+  margin-block: var(--sp-5);
+  margin-inline: auto;
+}
+
+/* 캡션 있는 이미지: _includes/figure.html */
+.prose .figure { margin: var(--sp-6) 0; }
+.prose .figure img { width: 100%; margin: 0 auto; border: 1px solid var(--color-border); }
+.prose .figure figcaption {
+  margin-top: var(--sp-3);
+  text-align: center;
+  font-size: var(--fs-sm);
+  line-height: 1.6;
+  color: var(--color-text-muted);
+}
 .prose a { text-decoration: underline; text-underline-offset: 3px; }
 
 .prose blockquote {
@@ -814,16 +829,6 @@ code, pre { font-family: var(--font-mono); font-size: 0.9em; }
   margin-top: var(--sp-7);
 }
 .pagination-info { color: var(--color-text-muted); font-size: var(--fs-sm); }
-
-/* 카테고리 인덱스 */
-.category-block + .category-block { margin-top: var(--sp-7); }
-.category-block-title {
-  display: flex;
-  align-items: baseline;
-  gap: var(--sp-3);
-  font-size: var(--fs-h3);
-}
-.category-block-count { color: var(--color-text-muted); font-size: var(--fs-sm); font-weight: 400; }
 
 /* 연락처 카드 */
 .contact-grid {

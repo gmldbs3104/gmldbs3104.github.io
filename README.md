@@ -13,7 +13,6 @@ GitHub Pages에 그대로 올릴 수 있습니다.
 ├── Gemfile
 ├── index.html                  # 홈 (히어로 + 토픽 필터 + 최신 글 + 사이드바)
 ├── blog.html                   # /blog/  전체 글 목록
-├── categories.html             # /categories/  카테고리별 모음
 ├── papers.html                 # /papers/  논문 리뷰 모음 (paper_review: true 인 글)
 ├── about.md                    # /about/
 ├── contact.md                  # /contact/
@@ -30,11 +29,13 @@ GitHub Pages에 그대로 올릴 수 있습니다.
 │   ├── post-card.html          # 글 카드 한 장
 │   ├── sidebar.html            # 프로필 / Popular Content / Tags
 │   ├── footer.html
+│   ├── figure.html             # 캡션 달린 이미지
 │   └── icon.html               # SVG 아이콘 모음
 ├── _posts/                     # 블로그 글
 └── assets/
     ├── css/main.css            # 전체 스타일 (CSS 변수 기반)
-    └── js/main.js              # 필터 · 검색 · 모바일 메뉴
+    ├── js/main.js              # 필터 · 검색 · 모바일 메뉴
+    └── images/                 # 글에 넣을 이미지
 ```
 
 ## 2. 실행
@@ -93,6 +94,39 @@ read_time: "6분"
 popular: true              # 사이드바 Popular Content에 우선 노출
 ---
 ```
+
+### 이미지 넣기
+
+이미지는 `assets/images/` 아래에 글마다 폴더를 하나씩 만들어 넣습니다.
+
+```
+assets/images/
+└── capstone/
+    ├── arch.png
+    └── demo.jpg
+```
+
+**캡션이 필요 없을 때** — 일반 마크다운
+
+```markdown
+![시스템 구조도](/assets/images/capstone/arch.png)
+```
+
+**캡션·크기를 지정할 때** — `figure.html` include
+
+```liquid
+{% include figure.html src="capstone/arch.png" alt="시스템 구조도" caption="그림 1. 전체 구조" %}
+{% include figure.html src="capstone/demo.jpg" caption="데모 화면" width="480px" %}
+```
+
+| 매개변수 | 설명 |
+| --- | --- |
+| `src` | `assets/images/` 기준 경로. `/`나 `http`로 시작하면 그대로 씁니다 |
+| `alt` | 대체 텍스트. 생략하면 `caption`을 씁니다 |
+| `caption` | 이미지 아래 설명 (마크다운 사용 가능) |
+| `width` | 최대 너비 (`480px`, `60%` 등). 생략하면 본문 폭에 맞춥니다 |
+
+파일 이름은 영문·숫자·하이픈으로 짓는 것이 안전합니다. (한글·공백은 URL 인코딩 문제가 생길 수 있습니다)
 
 ## 6. 토픽 필터 · 검색
 

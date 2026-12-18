@@ -1,0 +1,31 @@
+{%- comment -%}
+  본문에 캡션 달린 이미지를 넣습니다.
+
+  사용법:
+    {% include figure.html src="capstone/arch.png" alt="시스템 구조도" caption="그림 1. 전체 구조" %}
+
+  매개변수
+    src     (필수) assets/images/ 기준 경로. "/"나 "http"로 시작하면 그대로 씁니다.
+    alt     (권장) 대체 텍스트. 생략하면 caption을 씁니다.
+    caption (선택) 이미지 아래에 보일 설명
+    width   (선택) 최대 너비. 예: "480px", "60%"
+{%- endcomment -%}
+
+{%- assign src = include.src -%}
+{%- assign first = src | slice: 0 -%}
+{%- assign head4 = src | slice: 0, 4 -%}
+{%- if head4 != "http" -%}
+  {%- if first != "/" -%}
+    {%- assign src = "/assets/images/" | append: src -%}
+  {%- endif -%}
+  {%- assign src = src | relative_url -%}
+{%- endif -%}
+{%- assign alt = include.alt | default: include.caption | default: "" -%}
+
+<figure class="figure">
+  <img src="{{ src }}" alt="{{ alt | strip_html | escape }}" loading="lazy" decoding="async"
+       {%- if include.width %} style="max-width: {{ include.width }}"{% endif %}>
+  {%- if include.caption %}
+  <figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>
+  {%- endif %}
+</figure>
