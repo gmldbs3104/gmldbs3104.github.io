@@ -31,7 +31,9 @@ GitHub Pages에 그대로 올릴 수 있습니다.
 │   ├── footer.html
 │   ├── figure.html             # 캡션 달린 이미지
 │   └── icon.html               # SVG 아이콘 모음
-├── _posts/                     # 블로그 글
+├── _posts/
+│   ├── blog/                   # 블로그 글 (paper_review: false)
+│   └── papers/                 # 논문 리뷰 (paper_review: true)
 └── assets/
     ├── css/main.css            # 전체 스타일 (CSS 변수 기반)
     ├── js/main.js              # 필터 · 검색 · 모바일 메뉴
@@ -81,7 +83,9 @@ Poppins에는 한글 글리프가 없으므로 한글은 자동으로 다음 순
 
 ## 5. 글 쓰기
 
-`_posts/YYYY-MM-DD-slug.md`
+`_posts/blog/YYYY-MM-DD-slug.md` (논문 리뷰는 `_posts/papers/`)
+
+폴더는 파일 정리용입니다. 어느 탭에 나올지는 폴더가 아니라 아래 front matter로 정해지고, 글 주소도 폴더와 상관없습니다.
 
 ```yaml
 ---
