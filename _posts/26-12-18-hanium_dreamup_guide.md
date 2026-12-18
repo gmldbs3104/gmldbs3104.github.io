@@ -4,7 +4,7 @@ date: 2026-12-18
 categories: [retro]
 tags: [한이음, project]
 paper_review: false
-summary: "2026 한이음 드림업을 끝까지 해본 사람이 내년 지원자에게 남기는 정보와 팁"
+summary: "한이음 드림업 신청자를 위한 정보와 팁 정리"
 ---
 
 <!-- 서론 -->

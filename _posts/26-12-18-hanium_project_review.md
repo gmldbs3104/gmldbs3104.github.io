@@ -4,7 +4,7 @@ date: 2026-12-18
 categories: [project]
 tags: [한이음, FastAPI, Backend, AI]
 paper_review: false
-summary: "AI 손글씨 교정 플랫폼에서 백엔드를 맡으며 배운 것과 아쉬웠던 것"
+summary: "AI 손글씨 교정 플랫폼 프로젝트에서 백엔드를 맡으며 배운 것과 아쉬웠던 것"
 ---
 
 <!-- 서론 -->
