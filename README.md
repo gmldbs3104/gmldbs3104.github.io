@@ -12,8 +12,8 @@ GitHub Pages에 그대로 올릴 수 있습니다.
 ├── _config.yml                 # 사이트 정보·네비·히어로 문구·토픽 목록
 ├── Gemfile
 ├── index.html                  # 홈 (히어로 + 토픽 필터 + 최신 글 + 사이드바)
-├── blog.html                   # /blog/  전체 글 목록
-├── papers.html                 # /papers/  논문 리뷰 모음 (paper_review: true 인 글)
+├── blog.html                   # /blog/  논문 리뷰 외 글 (하위 탭: 뉴스·프로젝트·기술)
+├── papers.html                 # /papers/  논문 리뷰 모음 (paper_review: true 인 글, 카테고리별)
 ├── about.md                    # /about/
 ├── contact.md                  # /contact/
 ├── 404.html
@@ -87,13 +87,27 @@ Poppins에는 한글 글리프가 없으므로 한글은 자동으로 다음 순
 ---
 title: "글 제목"
 date: 2026-07-20 10:00:00 +0900
-categories: [React]        # 카드 상단 배지에 쓰입니다
-tags: [React, JavaScript]  # 토픽 필터 대상
+categories: [news]         # Blog 하위 탭 id 또는 논문 카테고리 (카드 배지에도 쓰입니다)
+tags: [React, JavaScript]  # 홈 화면 토픽 필터 대상
+paper_review: false        # true면 Paper Review 탭, false면 Blog 탭에 나옵니다
 summary: "카드에 보일 2~3줄 요약. 생략하면 본문 앞부분을 자동으로 씁니다."
 read_time: "6분"
 popular: true              # 사이드바 Popular Content에 우선 노출
 ---
 ```
+
+### 어느 탭에 나오나
+
+| 글 종류 | front matter | 나오는 곳 |
+| --- | --- | --- |
+| 테크 뉴스 정리 | `paper_review: false`, `categories: [news]` | Blog › 테크 뉴스 정리 |
+| 프로젝트 | `paper_review: false`, `categories: [project]` | Blog › 프로젝트 |
+| 기술 블로그 | `paper_review: false`, `categories: [tech]` | Blog › 기술 블로그 |
+| 논문 리뷰 | `paper_review: true`, `categories: [FDP]` 등 논문 주제 | Paper Review › 해당 카테고리 |
+
+- Blog 하위 탭 목록은 `_config.yml`의 `blog_sections`에서 바꿉니다. 한 줄 추가하면 탭이 하나 늘어납니다.
+- Paper Review의 카테고리 버튼은 논문 글의 `categories`에서 자동으로 만들어집니다.
+- `/blog/#project`처럼 주소에 탭 id를 붙이면 그 탭이 열린 채로 들어갑니다.
 
 ### 이미지 넣기
 

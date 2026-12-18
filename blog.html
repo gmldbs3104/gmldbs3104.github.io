@@ -2,17 +2,34 @@
 layout: default
 title: Blog
 permalink: /blog/
-description: "지금까지 쓴 모든 글"
+description: "테크 뉴스 정리, 프로젝트, 기술 블로그 글 모음"
 ---
+
+{%- comment -%}
+  논문 리뷰(paper_review: true)를 뺀 글만 보여 주고,
+  _config.yml의 blog_sections 를 하위 탭으로 씁니다.
+  글의 categories에 탭 id(news, project, tech …)를 넣으면 해당 탭에 나옵니다.
+  /blog/#news 처럼 해시로 들어오면 그 탭이 선택됩니다.
+{%- endcomment -%}
+{%- assign posts = site.posts | where_exp: "p", "p.paper_review != true" -%}
 
 <div class="container">
   <header class="page-head">
     <h1 class="page-title">Blog</h1>
-    <p class="page-subtitle lang-ko">지금까지 쓴 글 {{ site.posts.size }}개입니다. 주제로 걸러 보세요.</p>
+    <p class="page-subtitle lang-ko">지금까지 쓴 글 {{ posts.size }}개입니다.</p>
   </header>
 </div>
 
-{% include topics.html %}
+<section class="section section--tight topics" id="topics">
+  <div class="container">
+    <div class="pill-list" role="group" aria-label="블로그 하위 탭">
+      <button type="button" class="pill" data-filter="all" aria-pressed="true">전체</button>
+      {%- for section in site.blog_sections %}
+      <button type="button" class="pill" data-filter="{{ section.id | slugify }}" aria-pressed="false">{{ section.title }}</button>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
 
 <div class="container">
   <div class="layout">
@@ -20,14 +37,14 @@ description: "지금까지 쓴 모든 글"
       <p class="result-count" data-result-count aria-live="polite"></p>
 
       <ul class="post-list" data-post-list>
-        {%- for post in site.posts -%}
+        {%- for post in posts -%}
           {% include post-card.html post=post %}
         {%- endfor -%}
       </ul>
 
       <div class="empty-state lang-ko" data-empty-state>
-        <p><strong>조건에 맞는 글이 없습니다.</strong></p>
-        <p>다른 주제를 고르거나 검색어를 바꿔 보세요.</p>
+        <p><strong>아직 이 탭에 글이 없습니다.</strong></p>
+        <p>다른 탭을 고르거나 검색어를 바꿔 보세요.</p>
       </div>
     </section>
 

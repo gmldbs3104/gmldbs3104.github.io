@@ -6,6 +6,8 @@
 
 {%- assign post = include.post -%}
 {%- assign badge = post.categories.first | default: post.tags.first | default: "Blog" -%}
+{%- assign section = site.blog_sections | where: "id", badge | first -%}
+{%- if section -%}{%- assign badge = section.title -%}{%- endif -%}
 {%- if post.summary -%}
   {%- assign excerpt = post.summary -%}
 {%- else -%}

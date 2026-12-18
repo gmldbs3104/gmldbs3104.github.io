@@ -6,6 +6,8 @@ layout: default
 
   <header class="post-header">
     {%- assign badge = page.categories.first | default: page.tags.first -%}
+    {%- assign section = site.blog_sections | where: "id", badge | first -%}
+    {%- if section -%}{%- assign badge = section.title -%}{%- endif -%}
     {%- if badge %}<span class="badge">{{ badge }}</span>{% endif %}
 
     <h1 class="post-title">{{ page.title }}</h1>

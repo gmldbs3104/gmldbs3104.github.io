@@ -13,11 +13,11 @@ description: "읽은 논문을 정리한 리뷰 모음"
 <div class="container">
   <header class="page-head">
     <h1 class="page-title">Paper Review</h1>
-    <p class="page-subtitle lang-ko">지금까지 정리한 논문 리뷰 {{ papers.size }}개입니다. 주제로 걸러 보세요.</p>
+    <p class="page-subtitle lang-ko">지금까지 정리한 논문 리뷰 {{ papers.size }}개입니다. 카테고리로 나눠 보세요.</p>
   </header>
 </div>
 
-{% include topics.html posts=papers %}
+{% include topics.html posts=papers field="categories" %}
 
 <div class="container">
   <div class="layout">

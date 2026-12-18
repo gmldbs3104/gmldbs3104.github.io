@@ -135,6 +135,12 @@
       pills.forEach(function (p) {
         p.setAttribute('aria-pressed', String(p === pill));
       });
+      // 선택한 탭을 주소에 남겨 링크로 공유할 수 있게 (예: /blog/#news)
+      if (window.history && history.replaceState) {
+        var url = window.location.pathname + window.location.search +
+          (activeTag === 'all' ? '' : '#' + activeTag);
+        history.replaceState(null, '', url);
+      }
       applyFilters();
     });
   });

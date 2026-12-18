@@ -14,9 +14,13 @@
 {%- endfor -%}
 
 {%- if include.posts -%}
-  {%- comment -%} posts=... 로 넘기면 그 글들에 쓰인 태그만 버튼으로 만듭니다. {%- endcomment -%}
+  {%- comment -%}
+    posts=... 로 넘기면 그 글들에 쓰인 태그만 버튼으로 만듭니다.
+    field="categories" 를 같이 넘기면 태그 대신 카테고리로 버튼을 만듭니다.
+  {%- endcomment -%}
+  {%- assign field = include.field | default: "tags" -%}
   {%- for post in include.posts -%}
-    {%- for tag in post.tags -%}
+    {%- for tag in post[field] -%}
       {%- unless ordered contains tag -%}
         {%- assign one = tag | split: "||" -%}
         {%- assign ordered = ordered | concat: one -%}
