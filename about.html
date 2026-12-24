@@ -56,7 +56,7 @@ description: "Heeyun Ju — 운영체제 연구, 프론트엔드 개발, 통역"
       <li class="resume-item">
         <p class="resume-period">{{ item.period }}</p>
         <div class="resume-body lang-ko">
-          <p class="resume-title"><strong>{{ item.title }}</strong>{% if item.org %} <span class="resume-org">· {{ item.org }}</span>{% endif %}</p>
+          <p class="resume-title"><strong>{{ item.title }}</strong>{% if item.org %} <span class="resume-org">· {{ item.org }}</span>{% endif %}{% if item.location %} <span class="resume-org">· {{ item.location }}</span>{% endif %}</p>
           {%- if item.summary %}<p class="resume-summary">{{ item.summary | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
           {%- if item.details %}
           <ul class="resume-details">
