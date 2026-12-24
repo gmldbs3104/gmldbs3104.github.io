@@ -82,6 +82,10 @@ permalink: /blog/:year/:month/:day/:title/
 # 서버 사이드 페이지네이션은 쓰지 않습니다.
 home_post_limit: 8
 
+# Blog · Paper Review · Tags 목록에서 한 페이지에 보여 줄 글 수.
+# 선택한 카테고리(탭)의 글이 이보다 많으면 아래에 1, 2, 3 … 페이지 번호가 생깁니다.
+posts_per_page: 10
+
 markdown: kramdown
 highlighter: rouge
 kramdown:

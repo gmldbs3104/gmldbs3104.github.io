@@ -588,6 +588,52 @@ code, pre { font-family: var(--font-mono); font-size: 0.9em; }
   color: var(--color-text-muted);
 }
 
+/* 페이지 번호 (1 2 3 …) */
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: var(--sp-2);
+  margin-top: var(--sp-6);
+}
+.pagination[hidden] { display: none; }
+
+.page-btn {
+  min-width: 2.5rem;
+  height: 2.5rem;
+  padding: 0 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition: background var(--transition), color var(--transition),
+              border-color var(--transition);
+}
+.page-btn:hover:not(:disabled) {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+.page-btn[aria-current="page"] {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+}
+.page-btn--step { font-size: 1.125rem; }
+.page-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.page-gap {
+  min-width: 1.5rem;
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
 /* ==============================================================
    8. 사이드바
    ============================================================== */
@@ -987,7 +1033,7 @@ code, pre { font-family: var(--font-mono); font-size: 0.9em; }
 }
 
 @media print {
-  .site-header, .sidebar, .site-footer, .topics, .hero-actions { display: none; }
+  .site-header, .sidebar, .site-footer, .topics, .hero-actions, .pagination { display: none; }
   body { color: #000; }
   .layout { display: block; }
 }

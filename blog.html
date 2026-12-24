@@ -36,7 +36,7 @@ description: "공부·수업, 프로젝트·회고, 테크 뉴스, 정보 글 �
     <section aria-label="블로그 글 목록">
       <p class="result-count" data-result-count aria-live="polite"></p>
 
-      <ul class="post-list" data-post-list>
+      <ul class="post-list" data-post-list data-per-page="{{ site.posts_per_page }}">
         {%- for post in posts -%}
           {% include post-card.html post=post %}
         {%- endfor -%}
@@ -46,6 +46,8 @@ description: "공부·수업, 프로젝트·회고, 테크 뉴스, 정보 글 �
         <p><strong>아직 이 탭에 글이 없습니다.</strong></p>
         <p>다른 탭을 고르거나 검색어를 바꿔 보세요.</p>
       </div>
+
+      <nav class="pagination" data-pagination aria-label="페이지 이동" hidden></nav>
     </section>
 
     {% include sidebar.html %}

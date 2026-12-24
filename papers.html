@@ -24,7 +24,7 @@ description: "읽은 논문을 정리한 리뷰 모음"
     <section aria-label="논문 리뷰 목록">
       <p class="result-count" data-result-count aria-live="polite"></p>
 
-      <ul class="post-list" data-post-list>
+      <ul class="post-list" data-post-list data-per-page="{{ site.posts_per_page }}">
         {%- for post in papers -%}
           {% include post-card.html post=post %}
         {%- endfor -%}
@@ -34,6 +34,8 @@ description: "읽은 논문을 정리한 리뷰 모음"
         <p><strong>조건에 맞는 글이 없습니다.</strong></p>
         <p>다른 주제를 고르거나 검색어를 바꿔 보세요.</p>
       </div>
+
+      <nav class="pagination" data-pagination aria-label="페이지 이동" hidden></nav>
     </section>
 
     {% include sidebar.html %}

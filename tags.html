@@ -25,7 +25,7 @@ description: "태그로 모든 글 찾기"
     <section aria-label="태그별 글 목록">
       <p class="result-count" data-result-count aria-live="polite"></p>
 
-      <ul class="post-list" data-post-list>
+      <ul class="post-list" data-post-list data-per-page="{{ site.posts_per_page }}">
         {%- for post in site.posts -%}
           {% include post-card.html post=post %}
         {%- endfor -%}
@@ -35,6 +35,8 @@ description: "태그로 모든 글 찾기"
         <p><strong>조건에 맞는 글이 없습니다.</strong></p>
         <p>다른 태그를 고르거나 검색어를 바꿔 보세요.</p>
       </div>
+
+      <nav class="pagination" data-pagination aria-label="페이지 이동" hidden></nav>
     </section>
 
     {% include sidebar.html %}
