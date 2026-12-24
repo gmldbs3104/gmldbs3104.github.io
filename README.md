@@ -28,7 +28,7 @@ GitHub Pages에 그대로 올릴 수 있습니다.
 │   ├── hero.html               # 히어로 섹션
 │   ├── topics.html             # 알약형 태그 필터 버튼
 │   ├── post-card.html          # 글 카드 한 장
-│   ├── sidebar.html            # 프로필 / Popular Content / Tags
+│   ├── sidebar.html            # 프로필 / Tags(연구 키워드)
 │   ├── footer.html
 │   ├── figure.html             # 캡션 달린 이미지
 │   └── icon.html               # SVG 아이콘 모음
