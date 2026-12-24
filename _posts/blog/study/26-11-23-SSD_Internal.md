@@ -1,5 +1,5 @@
 ---
-title: "SSD 내부 구조"
+title: "[Storage] SSD 내부 구조"
 date: 2026-11-23
 categories: [study]
 tags: [SSD]

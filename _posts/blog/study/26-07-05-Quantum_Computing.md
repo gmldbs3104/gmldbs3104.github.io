@@ -1,5 +1,5 @@
 ---
-title: "양자 컴퓨팅"
+title: "[Quantum] 양자 컴퓨팅 기초"
 date: 2026-07-05
 categories: [study]
 tags: [Quantum Computing, Qubit]

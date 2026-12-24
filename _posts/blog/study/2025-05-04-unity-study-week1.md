@@ -1,5 +1,5 @@
 ---
-title: "Unity 스터디 1주차"
+title: "[Unity 스터디] 1주차"
 date: 2025-05-04 12:05:51 +0900
 categories: [study]
 tags: ["Unity 스터디", "Vector클래스", "메서드", "배열", "변수", "유니티 화면 구성", "제어문", "클래스"]

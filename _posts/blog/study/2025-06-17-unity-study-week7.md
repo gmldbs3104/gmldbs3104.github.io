@@ -1,5 +1,5 @@
 ---
-title: "Unity 스터디 7주차"
+title: "[Unity 스터디] 7주차"
 date: 2025-06-17 16:33:00 +0900
 categories: [study]
 tags: ["Unity 스터디"]

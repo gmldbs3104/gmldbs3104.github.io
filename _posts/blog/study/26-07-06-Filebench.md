@@ -1,5 +1,5 @@
 ---
-title: "Filebench 설치 방법 및 예제 실행"
+title: "[Storage] Filebench 설치와 예제 실행"
 date: 2026-07-06
 categories: [study]
 tags: [Filebench, Benchmark, Storage]

@@ -1,5 +1,5 @@
 ---
-title: "한이음 드림업 신청 전에 알아두면 좋은 것들"
+title: "[한이음 드림업] 신청 전에 알아두면 좋은 것들"
 date: 2026-12-18
 categories: [info]
 tags: [한이음, project]

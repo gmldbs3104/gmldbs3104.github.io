@@ -1,5 +1,5 @@
 ---
-title: "Unity 스터디 2주차"
+title: "[Unity 스터디] 2주차"
 date: 2025-05-05 03:18:32 +0900
 categories: [study]
 tags: ["Unity 스터디", "GameObject", "Scene 구성", "Sprite 렌더링", "컴포넌트"]

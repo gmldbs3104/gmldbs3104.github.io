@@ -1,5 +1,5 @@
 ---
-title: "리눅스 스토리지 스택 (Linux Kernel 6.18 기준)"
+title: "[Linux] 리눅스 스토리지 스택 (커널 6.18 기준)"
 date: 2026-07-24
 categories: [study]
 tags: [Linux, Kernel, Storage, VFS, blk-mq]

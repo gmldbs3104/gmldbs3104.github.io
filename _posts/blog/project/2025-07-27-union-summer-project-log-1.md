@@ -1,5 +1,5 @@
 ---
-title: "Union 여름 프로젝트 개발 일지-1"
+title: "[Farm System] Wivue 개발 일지 1"
 date: 2025-07-27 20:36:04 +0900
 categories: [project]
 tags: ["FarmSystem2025"]

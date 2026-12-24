@@ -1,7 +1,7 @@
 ---
-title: "SQLD 자격증 단기간(일주일) 합격 후기 + 공부 방법"
+title: "[SQLD] 일주일 합격 후기와 공부 방법"
 date: 2025-04-06 15:16:19 +0900
-categories: [study]
+categories: [info]
 tags: ["SQLD", "자격증", "합격수기"]
 paper_review: false
 summary: "제56회 SQL 개발자 자격증 벼락치기 합격 후기 feat. 이게 되네"

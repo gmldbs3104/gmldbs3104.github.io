@@ -1,5 +1,5 @@
 ---
-title: "Ubuntu 설정 + 리눅스 명령어 정리"
+title: "[Linux] Ubuntu 설정과 명령어 정리"
 date: 2026-10-14
 categories: [study]
 tags: [Linux, Ubuntu, Vim, tmux]

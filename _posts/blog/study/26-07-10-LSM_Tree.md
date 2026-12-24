@@ -1,5 +1,5 @@
 ---
-title: "LSM-Tree (Log-Structured Merge-Tree)"
+title: "[Storage] LSM-Tree (Log-Structured Merge-Tree)"
 date: 2026-07-10
 categories: [study]
 tags: [LSM-Tree, Storage, Database]

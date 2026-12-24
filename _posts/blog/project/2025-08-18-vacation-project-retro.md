@@ -1,5 +1,5 @@
 ---
-title: "방학 프로젝트 회고"
+title: "[Farm System] Wivue 프로젝트 회고"
 date: 2025-08-18 15:48:34 +0900
 categories: [project]
 tags: ["FarmSystem2025", "project"]
