@@ -5,7 +5,9 @@ title: null
 
 {% include hero.html %}
 
-{% include topics.html %}
+{%- comment -%} 홈에는 최신 글만 나오므로, 필터 버튼도 그 글들에 쓰인 태그로만 만듭니다. {%- endcomment -%}
+{%- assign latest = site.posts | slice: 0, site.home_post_limit -%}
+{% include topics.html posts=latest %}
 
 <div class="container">
   <div class="layout">
@@ -19,7 +21,7 @@ title: null
       <p class="result-count" data-result-count aria-live="polite"></p>
 
       <ul class="post-list" data-post-list>
-        {%- for post in site.posts limit: site.home_post_limit -%}
+        {%- for post in latest -%}
           {% include post-card.html post=post %}
         {%- endfor -%}
       </ul>
