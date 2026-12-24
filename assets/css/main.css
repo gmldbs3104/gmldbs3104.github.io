@@ -703,6 +703,15 @@ code, pre { font-family: var(--font-mono); font-size: 0.9em; }
   border-color: var(--color-primary);
   color: var(--color-primary);
 }
+.widget-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-top: var(--sp-4);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+}
+.widget-more svg { width: 14px; height: 14px; }
 
 .profile-card { text-align: center; }
 .profile-avatar {
