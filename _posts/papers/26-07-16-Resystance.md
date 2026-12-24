@@ -1,8 +1,8 @@
 ---
 title: "[ICDE '26] Resystance: Unleashing Hidden Performance of Compaction in LSM-trees via eBPF"
 date: 2026-07-16
-categories: [LSM-tree, eBPF, io_uring]
-tags: [LSM-tree, eBPF, io_uring, ICDE]
+categories: [LSM-Tree, eBPF, io_uring]
+tags: [LSM-Tree, eBPF, io_uring, ICDE]
 paper_review: true
 summary: "LSM-tree compaction이 일으키는 시스템 콜 오버헤드를 eBPF와 io_uring으로 줄여 성능 향상"
 ---
