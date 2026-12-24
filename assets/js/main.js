@@ -144,9 +144,6 @@
       } else {
         countEl.textContent = visible + '개의 글을 찾았습니다';
       }
-      if (totalPages > 1) {
-        countEl.textContent += ' · ' + currentPage + ' / ' + totalPages + ' 페이지';
-      }
     }
   }
 
