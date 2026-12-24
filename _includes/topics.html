@@ -5,7 +5,8 @@
   topics.visible_count 개까지만 보이고 나머지는 "More…" 로 펼칩니다.
 {%- endcomment -%}
 
-{%- assign visible_count = site.topics.visible_count | default: 5 -%}
+{%- comment -%} visible=숫자 로 넘기면 그 개수까지 보입니다 (Tags 페이지는 전부). {%- endcomment -%}
+{%- assign visible_count = include.visible | default: site.topics.visible_count | default: 5 -%}
 {%- assign ordered = "" | split: "" -%}
 
 {%- for name in site.topics.featured -%}
