@@ -13,11 +13,18 @@ headline:
   - "Undergraduate Student Researcher"
   - "동국대학교 NOSLab"
 
-# 학력: 아래 예시처럼 채우면 Education 섹션이 생깁니다.
-education: []
-#  - period: "20XX.03 – 현재"
-#    title: "동국대학교"
-#    org: "컴퓨터공학과"
+# 학력 (최근 것부터)
+education:
+  - period: "2023.03 – 현재"
+    title: "동국대학교"
+    org: "컴퓨터공학과"
+
+  - period: "2020.08 – 2023.01"
+    title: "경기여자고등학교"
+
+  - period: "2018.09 – 2020.06"
+    title: "West High School"
+    org: "Torrance, CA, USA"
 
 experience:
   - period: "2026.07 – 현재"
