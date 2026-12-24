@@ -8,10 +8,16 @@
 {%- comment -%} visible=숫자 로 넘기면 그 개수까지 보입니다 (Tags 페이지는 전부). {%- endcomment -%}
 {%- assign visible_count = include.visible | default: site.topics.visible_count | default: 5 -%}
 {%- assign ordered = "" | split: "" -%}
+{%- comment -%} seen: 이미 넣은 태그의 slug 목록. "LSM-tree"와 "LSM-Tree"처럼 slug가 같으면 버튼 하나만 만듭니다. {%- endcomment -%}
+{%- assign seen = "|" -%}
 
 {%- for name in site.topics.featured -%}
-  {%- assign one = name | split: "||" -%}
-  {%- assign ordered = ordered | concat: one -%}
+  {%- assign key = name | slugify | prepend: "|" | append: "|" -%}
+  {%- unless seen contains key -%}
+    {%- assign one = name | split: "||" -%}
+    {%- assign ordered = ordered | concat: one -%}
+    {%- assign seen = seen | append: key -%}
+  {%- endunless -%}
 {%- endfor -%}
 
 {%- if include.posts -%}
@@ -22,17 +28,21 @@
   {%- assign field = include.field | default: "tags" -%}
   {%- for post in include.posts -%}
     {%- for tag in post[field] -%}
-      {%- unless ordered contains tag -%}
+      {%- assign key = tag | slugify | prepend: "|" | append: "|" -%}
+      {%- unless seen contains key -%}
         {%- assign one = tag | split: "||" -%}
         {%- assign ordered = ordered | concat: one -%}
+        {%- assign seen = seen | append: key -%}
       {%- endunless -%}
     {%- endfor -%}
   {%- endfor -%}
 {%- else -%}
   {%- for tag in site.tags -%}
-    {%- unless ordered contains tag[0] -%}
+    {%- assign key = tag[0] | slugify | prepend: "|" | append: "|" -%}
+    {%- unless seen contains key -%}
       {%- assign one = tag[0] | split: "||" -%}
       {%- assign ordered = ordered | concat: one -%}
+      {%- assign seen = seen | append: key -%}
     {%- endunless -%}
   {%- endfor -%}
 {%- endif -%}
