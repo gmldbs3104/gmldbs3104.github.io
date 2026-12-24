@@ -2,7 +2,7 @@
 title: "[종합설계] 졸업 프로젝트 소개 및 회고"
 date: 2026-12-14
 categories: [project]
-tags: [종합설계, Computer Vision, Image Matching, Drone, 회고]
+tags: [종합설계, Computer Vision, Image Matching, Drone]
 paper_review: false
 summary: "스토리지만 하던 학부연구생의 비전 프로젝트 도전기 feat. 최우수상"
 ---

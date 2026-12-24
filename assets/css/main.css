@@ -887,6 +887,121 @@ code, pre { font-family: var(--font-mono); font-size: 0.9em; }
 .contact-card p { margin: 0; color: var(--color-text-muted); font-size: var(--fs-sm); }
 
 /* ==============================================================
+   9-1. About (이력서 형식) — 내용은 _data/about.yml
+   ============================================================== */
+.resume { max-width: 960px; padding-bottom: var(--sp-8); }
+
+.resume-head {
+  display: grid;
+  grid-template-columns: 168px minmax(0, 1fr);
+  gap: var(--sp-6);
+  align-items: center;
+  padding-block: var(--sp-7) var(--sp-6);
+}
+.resume-photo {
+  width: 168px;
+  aspect-ratio: 4 / 5;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--color-primary-soft);
+  color: var(--color-primary-deep);
+  display: grid;
+  place-items: center;
+  font-size: 3rem;
+  font-weight: 700;
+}
+.resume-photo img { width: 100%; height: 100%; object-fit: cover; }
+
+.resume-name { font-size: var(--fs-h1); margin: 0 0 var(--sp-2); }
+.resume-headline { margin: 0 0 var(--sp-4); color: var(--color-text); line-height: var(--lh-normal); }
+
+.resume-contact { margin: 0; padding: 0; list-style: none; font-size: var(--fs-sm); }
+.resume-contact li {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+  margin-top: var(--sp-1);
+}
+.resume-contact svg { width: 15px; height: 15px; flex: none; color: var(--color-text-muted); }
+.resume-contact a { color: var(--color-text); }
+.resume-contact a:hover { color: var(--color-primary); }
+
+.resume-section {
+  padding-block: var(--sp-6);
+  border-top: 1px solid var(--color-border);
+}
+.resume-section-title { font-size: 1.5rem; margin: 0 0 var(--sp-5); }
+
+/* 왼쪽 점 + 세로선으로 이어지는 타임라인 */
+.resume-timeline { margin: 0; padding: 0; list-style: none; }
+.resume-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 13rem minmax(0, 1fr);
+  gap: var(--sp-5);
+  padding-left: var(--sp-5);
+  padding-bottom: var(--sp-5);
+}
+.resume-item:last-child { padding-bottom: 0; }
+.resume-item::before {
+  content: "";
+  position: absolute;
+  left: 0; top: 0.6em;
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--color-primary);
+}
+.resume-item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 3px; top: calc(0.6em + 7px); bottom: -0.6em;
+  width: 1px;
+  background: var(--color-border);
+}
+.resume-period {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+  font-variant-numeric: tabular-nums;
+}
+.resume-body p, .resume-work p { margin: 0; }
+.resume-title { line-height: var(--lh-normal); }
+.resume-org { color: var(--color-text-muted); }
+.resume-summary {
+  margin-top: var(--sp-2) !important;
+  color: var(--color-text-muted);
+  font-size: 0.9375rem;
+  line-height: var(--lh-normal);
+}
+.resume-details {
+  margin: var(--sp-2) 0 0;
+  padding-left: 1.1rem;
+  font-size: 0.9375rem;
+  line-height: var(--lh-normal);
+}
+.resume-details li + li { margin-top: var(--sp-1); }
+
+/* 제목은 왼쪽, 종류는 오른쪽 */
+.resume-work { margin: 0; padding: 0; list-style: none; }
+.resume-work-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: var(--sp-5);
+}
+.resume-work-item + .resume-work-item { margin-top: var(--sp-5); }
+.resume-venue { margin-top: var(--sp-1) !important; color: var(--color-text-muted); font-size: var(--fs-sm); }
+.resume-kind { color: var(--color-primary-deep); font-size: var(--fs-sm); font-style: italic; white-space: nowrap; }
+.resume-work-desc { grid-column: 1 / -1; }
+
+@media (max-width: 768px) {
+  .resume-head { grid-template-columns: 1fr; gap: var(--sp-4); padding-top: var(--sp-6); }
+  .resume-photo { width: 120px; font-size: 2.25rem; }
+  .resume-item { grid-template-columns: 1fr; gap: var(--sp-1); }
+  .resume-work-item { grid-template-columns: 1fr; }
+  .resume-kind { order: -1; margin-bottom: var(--sp-1) !important; }
+}
+
+/* ==============================================================
    10. 푸터
    ============================================================== */
 .site-footer {

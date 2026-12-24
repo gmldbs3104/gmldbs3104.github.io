@@ -2,7 +2,7 @@
 title: "[Farm System] Wivue 프로젝트 회고"
 date: 2025-08-18 15:48:34 +0900
 categories: [project]
-tags: ["FarmSystem2025", "project"]
+tags: ["FarmSystem2025"]
 paper_review: false
 summary: "FarmSystem Union 2025 여름방학 프로젝트(Wivue)를 마치고 정리한 회고. 맡은 역할, 팀 갈등과 해결, 개발하면서 힘들었던 점."
 ---
