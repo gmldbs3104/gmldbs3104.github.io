@@ -2,7 +2,7 @@
 title: "[Unity 스터디] 7주차"
 date: 2025-06-17 16:33:00 +0900
 categories: [study]
-tags: ["Unity 스터디"]
+tags: [Unity]
 paper_review: false
 summary: "마리오st 2D 플랫포머 게임을 만들어보자-2"
 ---

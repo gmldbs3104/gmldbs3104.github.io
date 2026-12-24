@@ -2,7 +2,7 @@
 title: "[Unity 스터디] 3주차"
 date: 2025-05-13 01:35:50 +0900
 categories: [study]
-tags: ["Unity 스터디"]
+tags: [Unity]
 paper_review: false
 summary: "UI와 감독 오브젝트에 대하여 알아보자"
 ---

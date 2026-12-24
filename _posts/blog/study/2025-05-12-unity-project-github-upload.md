@@ -2,7 +2,7 @@
 title: "[Unity] GitHub에 Unity 프로젝트 올리는 방법"
 date: 2025-05-12 16:51:21 +0900
 categories: [study]
-tags: ["Unity 스터디"]
+tags: [Unity]
 paper_review: false
 summary: "프로젝트를 깃에서 관리해보자"
 ---

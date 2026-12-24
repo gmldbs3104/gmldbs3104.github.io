@@ -2,7 +2,7 @@
 title: "[Unity 스터디] 2주차 과제"
 date: 2025-05-12 16:08:41 +0900
 categories: [study]
-tags: ["Unity 스터디"]
+tags: [Unity]
 paper_review: false
 summary: "미로찾기 게임을 만들어보자"
 ---

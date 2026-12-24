@@ -2,7 +2,7 @@
 title: "[Unity 스터디] 4주차"
 date: 2025-05-19 17:39:58 +0900
 categories: [study]
-tags: ["Unity 스터디"]
+tags: [Unity]
 paper_review: false
 summary: "프리팹과 충돌 판정에 대해 알아보자"
 ---

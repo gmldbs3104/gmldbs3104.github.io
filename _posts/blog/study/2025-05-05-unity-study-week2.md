@@ -2,7 +2,7 @@
 title: "[Unity 스터디] 2주차"
 date: 2025-05-05 03:18:32 +0900
 categories: [study]
-tags: ["Unity 스터디", "GameObject", "Scene 구성", "Sprite 렌더링", "컴포넌트"]
+tags: [Unity]
 paper_review: false
 summary: "Unity 기본 구조에 대해 알아보자"
 ---

@@ -2,7 +2,7 @@
 title: "[Unity 스터디] 5주차"
 date: 2025-05-26 15:52:22 +0900
 categories: [study]
-tags: ["Unity 스터디"]
+tags: [Unity]
 paper_review: false
 summary: "고양이가 구름 위로 점프 해서 클리어 하는 게임을 만들어보자"
 ---
