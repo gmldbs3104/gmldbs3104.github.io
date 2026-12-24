@@ -21,26 +21,15 @@
     </ul>
   </section>
 
-  <!-- 태그: _config.yml의 sidebar.research_tags 에 적은 연구 키워드만 보여 줍니다. -->
-  {%- if site.tags.size > 0 %}
+  <!-- 태그: _config.yml의 sidebar.research_tags 를 적은 그대로 보여 줍니다. -->
+  {%- if site.sidebar.research_tags.size > 0 %}
   <section class="widget">
     <h2 class="widget-title">Tags</h2>
-    <div class="tag-cloud">
+    <ul class="tag-cloud">
       {%- for name in site.sidebar.research_tags %}
-        {%- assign key = name | slugify -%}
-        {%- assign count = 0 -%}
-        {%- for tag in site.tags -%}
-          {%- assign tag_key = tag[0] | slugify -%}
-          {%- if tag_key == key -%}{%- assign count = count | plus: tag[1].size -%}{%- endif -%}
-        {%- endfor -%}
-        {%- if count > 0 %}
-      <a class="tag-chip" href="{{ '/tags/' | relative_url }}#{{ key }}">
-        {{ name }} <span aria-hidden="true">·</span> {{ count }}
-      </a>
-        {%- endif -%}
+      <li class="tag-chip">{{ name }}</li>
       {%- endfor %}
-    </div>
-    <a class="widget-more" href="{{ '/tags/' | relative_url }}">모든 태그 보기 {% include icon.html name="chevron-right" %}</a>
+    </ul>
   </section>
   {%- endif %}
 </aside>

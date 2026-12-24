@@ -70,26 +70,14 @@ topics:
 # 사이드바
 # ---------------------------------------------------------------
 sidebar:
-  # 사이드바 Tags 상자에는 아래 연구 키워드만 이 순서대로 보입니다.
-  #  - 글에 실제로 쓰인 태그만 나오고, 아직 글이 없는 키워드는 숨겨집니다.
-  #  - 대소문자는 구분하지 않습니다 (LSM-tree = LSM-Tree).
-  #  - 모든 태그는 /tags/ 페이지에서 볼 수 있습니다.
+  # 사이드바 Tags 상자에 보일 연구 키워드. 글의 태그와 상관없이 적은 그대로, 이 순서대로 나옵니다.
   research_tags:
     - SSD
     - FDP
     - RAID
-    - AFA
-    - Emerging Storage
-    - Storage
+    - Emerging Storage Device
     - OS
-    - Linux
-    - Kernel
-    - Kernel-Bypass
-    - io_uring
-    - blk-mq
-    - VFS
-    - eBPF
-    - LSM-Tree
+    - Linux Kernel
 
 # ---------------------------------------------------------------
 # 빌드 설정

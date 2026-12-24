@@ -13,7 +13,6 @@ GitHub Pages에 그대로 올릴 수 있습니다.
 ├── Gemfile
 ├── index.html                  # 홈 (히어로 + 토픽 필터 + 최신 글 + 사이드바)
 ├── blog.html                   # /blog/  논문 리뷰 외 글 (하위 탭: 공부·수업 / 프로젝트·회고 / 테크 뉴스 / 정보)
-├── tags.html                   # /tags/  태그로 모든 글 찾기 (사이드바·글 하단 태그 링크 도착지)
 ├── papers.html                 # /papers/  논문 리뷰 모음 (paper_review: true 인 글, 카테고리별)
 ├── about.md                    # /about/
 ├── contact.md                  # /contact/
@@ -28,7 +27,7 @@ GitHub Pages에 그대로 올릴 수 있습니다.
 │   ├── hero.html               # 히어로 섹션
 │   ├── topics.html             # 알약형 태그 필터 버튼
 │   ├── post-card.html          # 글 카드 한 장
-│   ├── sidebar.html            # 프로필 / Tags(연구 키워드)
+│   ├── sidebar.html            # 프로필 / Tags(_config.yml의 연구 키워드)
 │   ├── footer.html
 │   ├── figure.html             # 캡션 달린 이미지
 │   └── icon.html               # SVG 아이콘 모음
@@ -159,7 +158,7 @@ assets/images/
 - 검색은 헤더 돋보기 아이콘 → 현재 페이지 글 목록을 제목·요약·태그로 걸러냅니다.
   선택된 태그와 검색어는 AND로 함께 적용되고, Esc로 닫힙니다.
 - `/#react` 처럼 해시로 들어오면 해당 태그가 자동 선택됩니다.
-- 사이드바 Tags와 글 하단 `#태그`는 모든 글이 있는 `/tags/#태그` 로 연결됩니다. (홈에는 최신 글만 있어서)
+- 사이드바 Tags는 `_config.yml`의 `sidebar.research_tags`를 그대로 보여 주는 고정 목록이고, 링크는 없습니다.
 
 ## 7. 반응형
 
