@@ -1,14 +1,3 @@
-{%- comment -%}
-  인기 글: 포스트 front matter에 popular: true 를 넣으면 우선 노출되고,
-  개수가 모자라면 최신 글로 채웁니다.
-{%- endcomment -%}
-
-{%- assign popular_count = site.sidebar.popular_count | default: 5 -%}
-{%- assign picked = site.posts | where: "popular", true -%}
-{%- if picked.size < popular_count -%}
-  {%- assign picked = site.posts -%}
-{%- endif -%}
-
 <aside class="sidebar" aria-label="사이드바">
 
   <!-- 프로필 -->
@@ -29,21 +18,6 @@
       {%- if site.social.linkedin %}
       <li>LinkedIn: <a href="https://www.linkedin.com/in/{{ site.social.linkedin }}/" rel="me noopener">{{ site.author.name }}</a></li>
       {%- endif %}
-    </ul>
-  </section>
-
-  <!-- 인기 글 -->
-  <section class="widget">
-    <h2 class="widget-title">{{ site.sidebar.popular_title | default: "Popular Content" }}</h2>
-    <ul class="popular-list">
-      {%- for post in picked limit: popular_count %}
-      <li>
-        <a class="popular-link" href="{{ post.url | relative_url }}">
-          {% include icon.html name="chevron-right" %}
-          <span>{{ post.title }}</span>
-        </a>
-      </li>
-      {%- endfor %}
     </ul>
   </section>
 

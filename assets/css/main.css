@@ -658,35 +658,6 @@ code, pre { font-family: var(--font-mono); font-size: 0.9em; }
   font-weight: 700;
 }
 
-.popular-list {
-  margin: 0; padding: 0;
-  list-style: none;
-  counter-reset: popular;
-}
-.popular-list li + li {
-  margin-top: var(--sp-3);
-  padding-top: var(--sp-3);
-  border-top: 1px solid var(--color-border);
-}
-
-.popular-link {
-  display: flex;
-  align-items: flex-start;
-  gap: var(--sp-3);
-  color: var(--color-text);
-  font-size: 0.9375rem;
-  line-height: 1.5;
-}
-.popular-link svg {
-  width: 14px; height: 14px;
-  margin-top: 0.3rem;
-  flex: none;
-  color: var(--color-primary);
-  transition: transform var(--transition);
-}
-.popular-link:hover { color: var(--color-primary); }
-.popular-link:hover svg { transform: translateX(3px); }
-
 .tag-cloud {
   display: flex;
   flex-wrap: wrap;
