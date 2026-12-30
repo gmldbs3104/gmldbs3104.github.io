@@ -185,6 +185,16 @@ sections:
           - label: "회고"
             url: "/blog/2024/07/22/camputhon_review/"
 
+      - period: "2023 여름방학"
+        title: "공주를 구해!: Unity 3D 액션 게임"
+        role: "방학 스터디 · 5인 팀 · 스테이지 배경·UI·로고"
+        details:
+          - "스테이지 배경과 전체 UI(타이틀, 조작법, 레벨 선택 등) 제작"
+          - "게임 로고 제작"
+        links:
+          - label: "회고"
+            url: "/blog/2023/08/31/save_the_princess_review/"
+
   - title: "Awards & Honors"
     type: dated
     items:
