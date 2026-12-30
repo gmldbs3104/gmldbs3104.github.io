@@ -210,6 +210,11 @@ sections:
           - label: "Unity 스터디 기록"
             url: "/blog/2025/05/04/unity-study-week1/"
 
+      - period: "2025.01 – 2025.12"
+        title: "뭉게구름"
+        org: "창작음악동아리"
+        role: "촬영부장"
+
   - title: "Teaching"
     items:
       - period: "2025.09 – 2025.12"
