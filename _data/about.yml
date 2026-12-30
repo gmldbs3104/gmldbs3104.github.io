@@ -136,6 +136,11 @@ sections:
         details:
           - "PCA 기반 레이어별 임베딩 시각화로 문맥 임베딩의 의미적 군집화 우위를 시각적으로 입증"
           - "다층 하이퍼그래프 구조 전반의 임베딩 분포를 비교해 모델 내부 표현 분석"
+        links:
+          - label: "GitHub"
+            url: "https://github.com/gyeongliny/2025-2-OSSP-2-team5-05"
+          - label: "회고"
+            url: "/blog/2025/12/20/ossp_review/"
 
       - period: "2025.07 – 2025.08"
         title: "Wivue: AI 기반 와이파이 장애 진단 및 대응 지원 시스템"
