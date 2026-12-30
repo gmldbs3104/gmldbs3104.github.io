@@ -153,6 +153,8 @@ sections:
         links:
           - label: "GitHub"
             url: "https://github.com/gmldbs3104/Union-Summer-Project-2025"
+          - label: "시연 영상"
+            url: "https://www.youtube.com/watch?v=8BXFbRDyLbA"
           - label: "회고"
             url: "/blog/2025/08/18/vacation-project-retro/"
 
