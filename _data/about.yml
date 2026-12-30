@@ -150,6 +150,16 @@ sections:
           - label: "회고"
             url: "/blog/2025/12/20/ossp_review/"
 
+      - period: "2025.09 – 2025.11"
+        title: "OTT 구독 최적화 서비스: 취향 분석 기반 구독 조합 추천 설계"
+        role: "소프트웨어공학 팀 프로젝트 · 4인 팀 · 팀장"
+        details:
+          - "기능 요구사항 20개 명세 및 유스케이스·시퀀스·클래스 다이어그램 설계 (구현 없이 설계까지)"
+          - "가성비형·취향형·트렌디형 세 가지 구독 조합을 추천하는 구조 설계"
+        links:
+          - label: "소개"
+            url: "/blog/2025/11/25/software_engineering_review/"
+
       - period: "2025.07 – 2025.08"
         title: "Wivue: AI 기반 와이파이 장애 진단 및 대응 지원 시스템"
         role: "Farm System Union 2025 여름방학 프로젝트 · PM · 백엔드/서버 관리"
@@ -178,6 +188,8 @@ sections:
         links:
           - label: "GitHub"
             url: "https://github.com/CSID-DGU/2024-2-DES4025-Passengers-02"
+          - label: "회고"
+            url: "/blog/2026/12/10/voisk_review/"
 
       - period: "2024.07"
         title: "공사중: 공강시간에 질문을 던져주는 사색 웹 서비스"
