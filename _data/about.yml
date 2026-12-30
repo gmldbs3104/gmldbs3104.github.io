@@ -187,6 +187,17 @@ sections:
           - label: "회고"
             url: "/blog/2024/07/22/camputhon_review/"
 
+      - period: "2023.09 – 2023.12"
+        title: "학식 혼잡도 측정: 교내 식당의 혼잡도와 남은 자리를 알려주는 앱"
+        role: "어드벤처디자인 · 5인 팀 · 무게 센서 개발"
+        details:
+          - "로드셀과 Arduino로 식판 무게 변화를 감지하는 무게 센서 제작"
+          - "특허 명세서 일부 작성 및 발표자료 제작"
+          - "어드벤처디자인 경진대회 장려상 (2023.12)"
+        links:
+          - label: "회고"
+            url: "/blog/2023/12/17/adventure_design_review/"
+
       - period: "2023.07 – 2023.08"
         title: "공주를 구해!: Unity 3D 액션 게임"
         role: "방학 스터디 · 5인 팀 · 스테이지 배경·UI·로고"
