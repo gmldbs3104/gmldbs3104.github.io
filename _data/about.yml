@@ -13,6 +13,12 @@
 #      period, title, org
 #  - table           : 왼쪽 이름 · 오른쪽 값 (스킬, 어학)
 #      label, value
+#
+# 작성 규칙 (형식을 맞추기 위한 것)
+#  - 프로젝트 제목은 "이름: 설명", 수상 제목은 "대회 + 상 이름"
+#  - 프로젝트 role 은 "과목·프로그램 · 인원 · 역할" 순서. 역할이 여러 개면 쉼표로 구분
+#  - 설명은 summary 대신 details 에, 명사로 끝나는 짧은 문구로. 수상·성과는 맨 마지막에 (YYYY.MM)
+#  - links 는 GitHub → 시연 영상·Figma → 회고 순서
 # ---------------------------------------------------------------
 
 # 사진: 비워 두면 이름 첫 글자로 대신합니다.
@@ -26,11 +32,12 @@ headline:
 sections:
   - title: "Education"
     items:
-      - period: "2023.03 – 2027.08 (졸업 예정)"
+      - period: "2023.03 – 2027.08"
         title: "동국대학교"
         org: "첨단융합대학 컴퓨터·AI학부"
         location: "서울 중구"
         details:
+          - "2027.08 졸업 예정"
           - "학점 3.96 / 4.5 (취득 107 / 130학점)"
           - "마이크로디그리: IoT 시스템기초"
 
@@ -47,17 +54,24 @@ sections:
       - period: "2026.07 – 현재"
         title: "동국대학교 NOSLab"
         location: "서울 중구"
-        role: "학부연구생 · 지도교수 강동현"
-        summary: "Emerging storage device를 연구하고 있습니다."
+        role: "학부연구생 (지도교수 강동현)"
+        details:
+          - "Emerging storage device 연구"
 
       - period: "2025.07 – 2025.08"
         title: "한전MCS(주)"
-        role: "공공데이터 분석 및 수집 기반 시스템 구축 일경험 인턴"
-        summary: "공공데이터 수집·분석 시스템 분야의 정부 지원 현장실습 프로그램에 선발되어 참여했습니다. 이 기간에 만든 서비스는 아래 Projects의 **요양이**입니다."
+        role: "일경험 인턴"
+        details:
+          - "정부 지원 현장실습 프로그램 선발, 공공데이터 분석 및 수집 기반 시스템 구축"
+          - "맞춤 요양 시설 추천 서비스 **요양이** 개발 (Projects 참고)"
 
       - period: "2024.07 – 2024.08"
         title: "제2회 융합대학연합학술제 Stem from [ ]"
-        role: "수료"
+        role: "5인 팀 · 서비스 기획, 와이어프레임"
+        details:
+          - "게임처럼 즐기는 AI 독서 플랫폼 **읽어바라** 기획"
+          - "서비스 이름과 캐릭터 제안, 홈·내 서재 와이어프레임 제작"
+          - "학술제 수료 (2024.08)"
         links:
           - label: "Figma"
             url: "https://www.figma.com/proto/Acwga8ckzWI9uYleFtATDa/%EC%9C%B5%EB%8C%80%EC%97%B0%ED%95%A9%ED%95%99%EC%88%A0%EC%A0%9C-3%ED%8C%80?node-id=658-5509&t=Xzof6eqF6ppPH62Z-0&scaling=scale-down&content-scaling=fixed&page-id=342%3A974&starting-point-node-id=658%3A5509"
@@ -67,26 +81,27 @@ sections:
       - period: "2023.10 – 2025.03"
         title: "AccessX Entertainment"
         role: "통역사 (프리랜서)"
-        summary: "내한 공연의 현장 통역과 스태프 리에종을 맡았습니다. 팝·록·K-pop·영화음악 오케스트라·클래식 발레 공연에서 리허설과 로드인 통역, 부서별 통역, 아티스트 호스피탈리티를 담당했습니다."
         details:
-          - "**Hans Zimmer Live in Korea** (2025.05) — 밴드 및 VIP 전담 통역, 호스피탈리티와 센딩 운영 지원"
-          - "**JENNIE, \"The Ruby Experience\"** (2025.03) — 영상 감독 전담 통역, 비주얼 디렉션 팀과 한국 제작진 사이 실시간 중계"
-          - "**Royal Classical Ballet 한국 투어** (2024.12) — 2주 투어 일정 통역, 단원 응급실 동행 및 의료 통역"
-          - "**Slash, Live in Korea** (2024.03) — 백스테이지 코디네이터 전담 통역, 무대·제작 부서 커뮤니케이션 지원"
-          - "**Sam Smith, \"GLORIA the Tour\" Korea** (2023.10) — 공연 통역 및 의상 부서 지원"
+          - "내한 공연 현장 통역 및 스태프 리에종 (리허설·로드인·부서별 통역, 아티스트 호스피탈리티)"
+          - "**Hans Zimmer Live in Korea** (2025.05): 밴드 및 VIP 전담 통역, 호스피탈리티와 센딩 운영 지원"
+          - "**JENNIE, \"The Ruby Experience\"** (2025.03): 영상 감독 전담 통역, 비주얼 디렉션 팀과 한국 제작진 사이 실시간 중계"
+          - "**Royal Classical Ballet 한국 투어** (2024.12): 2주 투어 일정 통역, 단원 응급실 동행 및 의료 통역"
+          - "**Slash, Live in Korea** (2024.03): 백스테이지 코디네이터 전담 통역, 무대·제작 부서 커뮤니케이션 지원"
+          - "**Sam Smith, \"GLORIA the Tour\" Korea** (2023.10): 공연 통역 및 의상 부서 지원"
 
       - period: "2019.09 – 2019.12"
         title: "SBS LA 지국"
         location: "Los Angeles, CA, USA"
         role: "인턴 (고등학교 재학 중)"
-        summary: "한 학기 동안 뉴스 준비를 도왔습니다."
+        details:
+          - "한 학기 동안 뉴스 준비 보조"
 
   - title: "Publications"
     type: list
     items:
       - title: "FDP의 특성 활용을 위한 RAID 최적화 기술"
-        kind: "Poster · 1저자"
-        venue: "KSC 2026 (한국소프트웨어종합학술대회) 학부생 포스터 발표"
+        kind: "포스터 · 1저자"
+        venue: "한국소프트웨어종합학술대회 (KSC 2026) · 학부생 포스터 발표"
         authors: "**주희윤**, 이찬용, 강동현"
 
   - title: "Patents"
@@ -99,18 +114,20 @@ sections:
 
       - title: "시각장애인의 접근성 향상을 위한 스크린 리더 기반 키오스크 시스템"
         kind: "특허 등록"
-        venue: "등록번호 10-3063637 · 2026.12.10 등록 (출원번호 10-2025-0028145 · 2025.03.05 출원)"
-        summary: "스크린 리더로는 탐색할 수 없는 터치스크린 키오스크를 대신해 시각장애인이 NFC로 본인의 모바일 기기에서 주문할 수 있게 하는 시스템입니다. 아래 Projects의 **VOISK**에서 나왔습니다."
+        venue: "등록번호 10-3063637 · 2026.12.10 등록 / 출원번호 10-2025-0028145 · 2025.03.05 출원"
+        details:
+          - "시각장애인이 터치스크린 키오스크 대신 NFC로 본인의 모바일 기기에서 주문하는 시스템"
+          - "캡스톤디자인 프로젝트 **VOISK**의 결과물 (Projects 참고)"
 
   - title: "Projects"
     items:
       - period: "2026.09 – 2026.12"
         title: "Trone: 신뢰도 기반 GPS-Free 드론 위치추정 및 항법"
-        role: "종합설계(졸업 프로젝트) · 4인 팀 · 연구 진행"
+        role: "종합설계 (졸업 프로젝트) · 4인 팀 · 연구"
         details:
           - "드론 사진과 위성 지도의 매칭 결과를 언제 믿고 언제 버릴지 정하는 규칙(R1 Inlier Gate·R4 Neighbor Recovery) 설계"
           - "UAV-VisLoc 1 km 항법 92구간에서 40 m 이내 도착 비율 44.6% → 77.2%"
-          - "교내 종합설계 결과발표회 1등 · 최우수상"
+          - "종합설계 결과발표회 최우수상, 1등 (2026.12)"
         links:
           - label: "GitHub"
             url: "https://github.com/yijuuuun/trone-imatch"
@@ -118,12 +135,12 @@ sections:
             url: "/blog/2026/12/14/capstone_review/"
 
       - period: "2026.03 – 2026.10"
-        title: "한이음 드림업: AI 기반 실시간 손글씨 교정 플랫폼"
-        role: "팀장 · PM · 백엔드"
+        title: "AI 손글씨 교정 플랫폼: 글자 단위로 필기를 분석하는 실시간 교정 서비스"
+        role: "한이음 드림업 · 팀장, PM, 백엔드"
         details:
           - "FastAPI + Uvicorn 기반 비동기 AI 추론 서버 설계 및 구현"
           - "YOLO 모델 API 연동 및 AWS S3/RDS 클라우드 인프라 구성"
-          - "우수 프로젝트 선정 (2026.07)"
+          - "한이음 드림업 우수 프로젝트 선정 (2026.07)"
         links:
           - label: "GitHub"
             url: "https://github.com/gmldbs3104/2026-hanium-project"
@@ -131,19 +148,23 @@ sections:
             url: "/blog/2026/12/18/hanium_project_review/"
 
       - period: "2026.01"
-        title: "IoT 기반 스마트 TTI 라벨과 블록체인을 결합한 제주 농축산물 콜드체인 보험 서비스"
+        title: "제주바로: IoT 스마트 라벨과 블록체인을 결합한 제주 농축산물 콜드체인 보험 서비스"
+        role: "Jeju UPRise · 4인 팀 · 서비스 설계, 발표"
         details:
-          - "온습도·충격 실시간 모니터링과 NFC 태깅 기반 자동 보험금 청구 시스템 기획"
-          - "생산자와 운송자 간 책임 소재 분쟁 해소 및 미청구 보상금 100% 수령을 목표로 한 스마트 컨트랙트 기반 물류 신뢰 생태계 설계"
+          - "온습도·충격 모니터링과 NFC 태깅 기반 자동 보험금 청구 시스템 기획"
+          - "생산자와 운송자 간 책임 소재 분쟁을 줄이는 스마트 컨트랙트 기반 물류 구조 설계"
+          - "Jeju UPRise 발표 우수상 (2026.01)"
         links:
           - label: "회고"
             url: "/blog/2026/01/21/jejubaro_review/"
 
       - period: "2025.09 – 2025.12"
-        title: "EHR-based In-Hospital Mortality Prediction using ClinicalBERT and TM-HGNN"
+        title: "ICU 사망 예측: ClinicalBERT와 TM-HGNN을 결합한 입원 중 사망 예측 모델"
+        role: "공개SW프로젝트 · 5인 팀 · 모델 구현, 시각화"
         details:
-          - "PCA 기반 레이어별 임베딩 시각화로 문맥 임베딩의 의미적 군집화 우위를 시각적으로 입증"
-          - "다층 하이퍼그래프 구조 전반의 임베딩 분포를 비교해 모델 내부 표현 분석"
+          - "TM-HGNN의 단어 임베딩을 ClinicalBERT로 바꾼 모델 구현 및 실험"
+          - "PCA 기반 레이어별 임베딩 시각화로 모델 내부 표현 비교·분석"
+          - "비교 모델 중 가장 높은 성능 달성 (AUROC 0.901, AUPRC 0.605)"
         links:
           - label: "GitHub"
             url: "https://github.com/gyeongliny/2025-2-OSSP-2-team5-05"
@@ -151,18 +172,22 @@ sections:
             url: "/blog/2025/12/20/ossp_review/"
 
       - period: "2025.09 – 2025.11"
-        title: "OTT 구독 최적화 서비스: 취향 분석 기반 구독 조합 추천 설계"
-        role: "소프트웨어공학 팀 프로젝트 · 4인 팀 · 팀장"
+        title: "OTT 구독 최적화: 취향 분석 기반 구독 조합 추천 서비스 설계"
+        role: "소프트웨어공학 · 4인 팀 · 팀장"
         details:
-          - "기능 요구사항 20개 명세 및 유스케이스·시퀀스·클래스 다이어그램 설계 (구현 없이 설계까지)"
+          - "기능 요구사항 20개 명세 및 유스케이스·시퀀스·클래스 다이어그램 작성 (설계까지 진행)"
           - "가성비형·취향형·트렌디형 세 가지 구독 조합을 추천하는 구조 설계"
         links:
-          - label: "소개"
+          - label: "회고"
             url: "/blog/2025/11/25/software_engineering_review/"
 
       - period: "2025.07 – 2025.08"
         title: "Wivue: AI 기반 와이파이 장애 진단 및 대응 지원 시스템"
-        role: "Farm System Union 2025 여름방학 프로젝트 · PM · 백엔드/서버 관리"
+        role: "Farm System Union · 5인 팀 · PM, 백엔드"
+        details:
+          - "Flask 서버와 데이터베이스 연동 및 AWS EC2 배포"
+          - "Slack Webhook 기반 장애 알림 시스템 개발"
+          - "프로젝트 일정 관리 및 회의 진행"
         links:
           - label: "GitHub"
             url: "https://github.com/gmldbs3104/Union-Summer-Project-2025"
@@ -176,15 +201,16 @@ sections:
         role: "한전MCS(주) 인턴 · 프론트엔드"
         details:
           - "Figma를 사용한 고령자 친화 UX/UI 디자인"
-          - "React를 사용한 웹앱 프론트엔드 개발"
-          - "검색·필터링·시설 상세 화면을 구현하며 추천 로직을 고령층과 보호자가 따라갈 수 있는 흐름으로 정리"
+          - "React를 사용한 검색·필터링·시설 상세 화면 개발"
+          - "고령층과 보호자가 따라가기 쉬운 추천 흐름 설계"
 
       - period: "2024.09 – 2025.03"
         title: "VOISK: 시각장애인을 위한 NFC 통신 기반 모바일 주문 및 키오스크 연계 시스템"
+        role: "기업사회맞춤형캡스톤디자인 · 5인 팀 · UI 디자인"
         details:
-          - "VoiceOver 사용성 향상을 위한 시각장애인 전용 UI 개발"
-          - "Figma를 사용한 앱 프로토타입 제작"
-          - "특허 등록 (10-3063637 · 2026.12.10)"
+          - "VoiceOver 사용성 향상을 위한 시각장애인 전용 UI 설계"
+          - "Figma를 사용한 프로토타입 제작 및 VoiceOver 테스트"
+          - "특허 등록 (2026.12)"
         links:
           - label: "GitHub"
             url: "https://github.com/CSID-DGU/2024-2-DES4025-Passengers-02"
@@ -192,20 +218,21 @@ sections:
             url: "/blog/2026/12/10/voisk_review/"
 
       - period: "2024.09 – 2024.12"
-        title: "DNA 염기서열 재구성 알고리즘 구현 및 비교"
-        role: "알고리즘 팀 프로젝트 · 4인 팀"
+        title: "DNA 염기서열 재구성: 5가지 알고리즘 구현 및 비교"
+        role: "알고리즘 · 4인 팀"
         details:
-          - "Brute Force, KMP, Rabin-Karp, De Bruijn Graph(Eulerian·Hamiltonian) 5가지를 Python으로 구현해 시간과 정확도 비교"
-          - "전체 길이 1만, 오버랩 47 조건에서 De Bruijn Graph(Eulerian)가 Brute Force보다 약 400배 빠름 (51.78초 → 0.13초)"
+          - "Brute Force, KMP, Rabin-Karp, De Bruijn Graph(Eulerian·Hamiltonian)의 시간과 정확도 비교"
+          - "길이 1만, 오버랩 47 조건에서 De Bruijn Graph(Eulerian)로 약 400배 단축 (51.78초 → 0.13초)"
         links:
-          - label: "소개"
+          - label: "회고"
             url: "/blog/2024/12/02/algorithm_dna_review/"
 
       - period: "2024.07"
         title: "공사중: 공강시간에 질문을 던져주는 사색 웹 서비스"
         role: "교내 해커톤 Camputhon · 5인 팀 · 프론트엔드"
         details:
-          - "화면 설계 및 HTML·CSS·JavaScript 프론트엔드 개발"
+          - "서비스 화면 설계"
+          - "HTML, CSS, JavaScript를 사용한 프론트엔드 개발"
         links:
           - label: "GitHub"
             url: "https://github.com/yslmoment/camputhon_12"
@@ -214,7 +241,7 @@ sections:
 
       - period: "2023.09 – 2023.12"
         title: "학식 혼잡도 측정: 교내 식당의 혼잡도와 남은 자리를 알려주는 앱"
-        role: "어드벤처디자인 · 5인 팀 · 무게 센서 개발"
+        role: "어드벤처디자인 · 5인 팀 · 무게 센서"
         details:
           - "로드셀과 Arduino로 식판 무게 변화를 감지하는 무게 센서 제작"
           - "특허 명세서 일부 작성 및 발표자료 제작"
@@ -225,7 +252,7 @@ sections:
 
       - period: "2023.07 – 2023.08"
         title: "공주를 구해!: Unity 3D 액션 게임"
-        role: "방학 스터디 · 5인 팀 · 스테이지 배경·UI·로고"
+        role: "여름방학 스터디 · 5인 팀 · 배경, UI, 로고"
         details:
           - "스테이지 배경과 전체 UI(타이틀, 조작법, 레벨 선택 등) 제작"
           - "게임 로고 제작"
@@ -237,23 +264,21 @@ sections:
     type: dated
     items:
       - period: "2026.12"
-        title: "최우수상 (1등)"
-        org: "동국대학교 종합설계 결과발표회"
+        title: "종합설계 결과발표회 최우수상 (1등)"
+        org: "동국대학교"
       - period: "2026.07"
-        title: "우수 프로젝트 선정"
-        org: "한이음 드림업"
+        title: "한이음 드림업 우수 프로젝트 선정"
       - period: "2026.02"
         title: "2025-2학기 학기우등생"
         org: "동국대학교"
       - period: "2026.01"
-        title: "'Jeju UPRise' 발표 우수상"
+        title: "Jeju UPRise 발표 우수상"
         org: "세종대학교 사물인터넷 혁신융합대학사업단"
       - period: "2025.05"
         title: "Farm System Union 아이디어톤 우수상"
         org: "동국대학교 SW교육원"
       - period: "2024.03"
-        title: "장학생 선정"
-        org: "싱글벙글장학재단"
+        title: "싱글벙글장학재단 장학생 선정"
       - period: "2024.01"
         title: "2023-2학기 학기우등생"
         org: "동국대학교"
@@ -261,8 +286,7 @@ sections:
         title: "어드벤처디자인 경진대회 장려상"
         org: "동국대학교 공학교육혁신센터"
       - period: "2019.04"
-        title: "President's Volunteer Service Award (Gold)"
-        org: "미국 대통령 자원봉사상"
+        title: "미국 대통령 자원봉사상 (President's Volunteer Service Award, Gold)"
 
   - title: "Activities"
     items:
@@ -270,21 +294,20 @@ sections:
         title: "Farm System"
         org: "동국대학교 SW교육원"
         role: "Union장"
-        summary: "동국대학교 SW교육원 산하의 학생 주도 SW/AI 자율 학습·융합 기술 동아리입니다."
         details:
-          - "Union장으로 Union 활동 운영"
-          - "Union 2025 여름방학 프로젝트 Wivue에서 PM과 백엔드/서버 관리 담당"
+          - "학생 주도 SW/AI 자율 학습·융합 기술 동아리의 Union 활동 운영"
+          - "여름방학 프로젝트 **Wivue** 진행 (Projects 참고)"
           - "Unity 스터디 진행 (2025.05 – 2025.06)"
         links:
-          - label: "Unity 스터디 기록"
+          - label: "스터디 기록"
             url: "/blog/2025/05/04/unity-study-week1/"
 
       - period: "2025.01 – 2025.12"
         title: "뭉게구름"
         org: "동국대학교 중앙동아리"
         role: "촬영부장"
-        summary: "동국대학교 서울캠퍼스 중앙동아리 공연분과 소속 창작음악 밴드 동아리입니다."
         details:
+          - "서울캠퍼스 공연분과 소속 창작음악 밴드 동아리"
           - "공연 영상·사진 촬영 및 영상 편집"
           - "촬영부원 대상 카메라 사용법 교육"
 
@@ -303,7 +326,8 @@ sections:
       - period: "2025.03 – 2025.06"
         title: "특수학급 멘토링"
         role: "멘토"
-        summary: "특수학급 고등학생이 IT 챌린지에 나갈 수 있도록 LLM 사용법과 영상 편집 방법을 가르쳤습니다."
+        details:
+          - "특수학급 고등학생의 IT 챌린지 참가를 위한 LLM 사용법 및 영상 편집 지도"
 
       - period: "2022.09 – 2025.10"
         title: "학원 조교"
@@ -326,8 +350,8 @@ sections:
   - title: "Others"
     type: table
     items:
-      - label: "English"
-        value: "유창 · TOEIC 940 (2025.01) · 미국 고등학교 재학, 내한 공연 통역"
+      - label: "영어"
+        value: "유창 · TOEIC 940 (2025.01) · 미국 고등학교 재학 · 내한 공연 통역"
       - label: "한국어"
         value: "모국어"
       - label: "자격증"
