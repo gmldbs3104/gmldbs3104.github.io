@@ -8,7 +8,14 @@
 {%- assign badge = post.categories.first | default: post.tags.first | default: "Blog" -%}
 {%- assign section = site.blog_sections | where: "id", badge | first -%}
 {%- if section -%}{%- assign badge = section.title -%}{%- endif -%}
-{%- if post.summary -%}
+{%- comment -%}
+  summary: "." 처럼 점만 적으면 요약을 비워 둔 것으로 보고 카드에 요약 줄을 띄우지 않습니다.
+  (summary를 아예 안 쓰면 본문 앞부분이 자동으로 요약이 됩니다.)
+{%- endcomment -%}
+{%- assign summary = post.summary | strip -%}
+{%- if summary == "." -%}
+  {%- assign excerpt = "" -%}
+{%- elsif post.summary -%}
   {%- assign excerpt = post.summary -%}
 {%- else -%}
   {%- assign excerpt = post.excerpt | strip_html | normalize_whitespace | truncate: 180 -%}
@@ -29,7 +36,9 @@
     <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
   </h3>
 
+  {%- if excerpt != "" %}
   <p class="post-card-excerpt lang-ko">{{ excerpt }}</p>
+  {%- endif %}
 
   <div class="post-card-foot">
     <a class="read-more" href="{{ post.url | relative_url }}">
