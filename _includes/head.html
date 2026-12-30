@@ -3,17 +3,13 @@
 <meta name="theme-color" content="#FFFFFF">
 
 <title>{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }} · {{ site.tagline }}{% endif %}</title>
-{%- comment -%} summary: "." 는 요약을 비워 둔 것이므로 설명으로 쓰지 않습니다. {%- endcomment -%}
-{%- assign meta_summary = page.summary | strip -%}
-{%- if meta_summary == "." -%}{%- assign meta_summary = nil -%}{%- endif -%}
-{%- assign meta_description = page.description | default: meta_summary | default: site.description | strip_html | truncate: 160 -%}
-<meta name="description" content="{{ meta_description }}">
+<meta name="description" content="{{ page.description | default: page.summary | default: site.description | strip_html | truncate: 160 }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 
 <!-- Open Graph -->
 <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
 <meta property="og:title" content="{{ page.title | default: site.title }}">
-<meta property="og:description" content="{{ meta_description }}">
+<meta property="og:description" content="{{ page.description | default: page.summary | default: site.description | strip_html | truncate: 160 }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
 <meta property="og:site_name" content="{{ site.title }}">
 

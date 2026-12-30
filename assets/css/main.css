@@ -541,9 +541,6 @@ code, pre { font-family: var(--font-mono); font-size: 0.9em; }
   overflow: hidden;
 }
 
-/* 요약을 비워 둔 글(summary: ".")은 제목 바로 아래에 날짜 줄이 옵니다 */
-.post-card-title + .post-card-foot { margin-top: var(--sp-3); }
-
 .post-card-foot {
   display: flex;
   align-items: center;
