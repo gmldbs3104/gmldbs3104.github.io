@@ -191,6 +191,16 @@ sections:
           - label: "회고"
             url: "/blog/2026/12/10/voisk_review/"
 
+      - period: "2024.09 – 2024.12"
+        title: "DNA 염기서열 재구성 알고리즘 구현 및 비교"
+        role: "알고리즘 팀 프로젝트 · 4인 팀"
+        details:
+          - "Brute Force, KMP, Rabin-Karp, De Bruijn Graph(Eulerian·Hamiltonian) 5가지를 Python으로 구현해 시간과 정확도 비교"
+          - "전체 길이 1만, 오버랩 47 조건에서 De Bruijn Graph(Eulerian)가 Brute Force보다 약 400배 빠름 (51.78초 → 0.13초)"
+        links:
+          - label: "소개"
+            url: "/blog/2024/12/02/algorithm_dna_review/"
+
       - period: "2024.07"
         title: "공사중: 공강시간에 질문을 던져주는 사색 웹 서비스"
         role: "교내 해커톤 Camputhon · 5인 팀 · 프론트엔드"
