@@ -1016,6 +1016,52 @@ code, pre { font-family: var(--font-mono); font-size: 0.9em; }
 }
 .resume-details li + li { margin-top: var(--sp-1); }
 
+/* 역할 · 직함 줄 (제목 아래) */
+.resume-role {
+  margin-top: var(--sp-1) !important;
+  color: var(--color-primary-deep);
+  font-size: var(--fs-sm);
+  font-weight: 500;
+}
+
+/* GitHub · 회고 같은 링크 */
+.resume-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2);
+  margin-top: var(--sp-3) !important;
+}
+.resume-links a {
+  padding: 0.125rem 0.625rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  font-size: var(--fs-xs);
+  color: var(--color-text);
+}
+.resume-links a:hover { border-color: var(--color-primary); color: var(--color-primary); }
+
+/* 수상처럼 한 줄짜리 목록 */
+.resume-dated { margin: 0; padding: 0 0 0 var(--sp-5); list-style: none; }
+.resume-dated li {
+  display: grid;
+  grid-template-columns: 13rem minmax(0, 1fr);
+  gap: var(--sp-5);
+  line-height: var(--lh-normal);
+}
+.resume-dated li + li { margin-top: var(--sp-2); }
+
+/* 스킬 · 어학 */
+.resume-table {
+  display: grid;
+  grid-template-columns: 13rem minmax(0, 1fr);
+  gap: var(--sp-2) var(--sp-5);
+  margin: 0;
+  padding-left: var(--sp-5);
+  line-height: var(--lh-normal);
+}
+.resume-table dt { font-weight: 600; }
+.resume-table dd { margin: 0; color: var(--color-text); }
+
 /* 제목은 왼쪽, 종류는 오른쪽 */
 .resume-work { margin: 0; padding: 0; list-style: none; }
 .resume-work-item {
@@ -1034,6 +1080,11 @@ code, pre { font-family: var(--font-mono); font-size: 0.9em; }
   .resume-item { grid-template-columns: 1fr; gap: var(--sp-1); }
   .resume-work-item { grid-template-columns: 1fr; }
   .resume-kind { order: -1; margin-bottom: var(--sp-1) !important; }
+  .resume-dated { padding-left: 0; }
+  .resume-dated li { grid-template-columns: 1fr; gap: 0; }
+  .resume-dated li + li { margin-top: var(--sp-3); }
+  .resume-table { grid-template-columns: 1fr; gap: 0; padding-left: 0; }
+  .resume-table dd + dt { margin-top: var(--sp-3); }
 }
 
 /* ==============================================================

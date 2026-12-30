@@ -6,8 +6,8 @@ description: "Heeyun Ju — 운영체제 연구, 프론트엔드 개발, 통역"
 ---
 
 {%- comment -%}
-  이력서 형식의 About 페이지. 내용은 _data/about.yml 에서 고칩니다.
-  섹션마다 "왼쪽 기간 · 오른쪽 내용" 타임라인으로 보여 줍니다.
+  이력서 형식의 About 페이지. 내용과 섹션 순서는 _data/about.yml 에서 고칩니다.
+  섹션 type: timeline(기본) · list(논문·특허) · dated(수상) · table(스킬·어학)
 {%- endcomment -%}
 {%- assign about = site.data.about -%}
 
@@ -45,61 +45,68 @@ description: "Heeyun Ju — 운영체제 연구, 프론트엔드 개발, 통역"
     </div>
   </header>
 
-  {%- assign sections = "education,experience" | split: "," -%}
-  {%- for key in sections -%}
-    {%- assign items = about[key] -%}
-    {%- if items and items.size > 0 %}
-  <section class="resume-section" aria-labelledby="resume-{{ key }}">
-    <h2 class="resume-section-title" id="resume-{{ key }}">{{ key | capitalize }}</h2>
-    <ol class="resume-timeline">
-      {%- for item in items %}
-      <li class="resume-item">
-        <p class="resume-period">{{ item.period }}</p>
-        <div class="resume-body lang-ko">
-          <p class="resume-title"><strong>{{ item.title }}</strong>{% if item.org %} <span class="resume-org">· {{ item.org }}</span>{% endif %}{% if item.location %} <span class="resume-org">· {{ item.location }}</span>{% endif %}</p>
-          {%- if item.summary %}<p class="resume-summary">{{ item.summary | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
-          {%- if item.details %}
-          <ul class="resume-details">
-            {%- for d in item.details %}
-            <li>{{ d | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
-            {%- endfor %}
-          </ul>
-          {%- endif %}
-        </div>
-      </li>
-      {%- endfor %}
-    </ol>
-  </section>
-    {%- endif -%}
-  {%- endfor %}
+  {%- for section in about.sections -%}
+    {%- if section.items and section.items.size > 0 -%}
+    {%- assign sid = section.title | slugify | prepend: "resume-" %}
+  <section class="resume-section" aria-labelledby="{{ sid }}">
+    <h2 class="resume-section-title" id="{{ sid }}">{{ section.title }}</h2>
 
-  {%- if about.work and about.work.size > 0 %}
-  <section class="resume-section" aria-labelledby="resume-work">
-    <h2 class="resume-section-title" id="resume-work">{{ about.work_title | default: "Work" }}</h2>
+    {%- case section.type -%}
+
+    {%- when "list" %}
     <ul class="resume-work">
-      {%- for w in about.work %}
+      {%- for w in section.items %}
       <li class="resume-work-item">
         <div class="resume-work-main lang-ko">
           <p class="resume-title"><strong>{{ w.title }}</strong></p>
           {%- if w.venue %}<p class="resume-venue">{{ w.venue }}</p>{% endif %}
+          {%- if w.authors %}<p class="resume-venue">{{ w.authors | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
         </div>
         {%- if w.kind %}<p class="resume-kind">{{ w.kind }}</p>{% endif %}
-        {%- if w.summary or w.details %}
-        <div class="resume-work-desc lang-ko">
-          {%- if w.summary %}<p class="resume-summary">{{ w.summary | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
-          {%- if w.details %}
-          <ul class="resume-details">
-            {%- for d in w.details %}
-            <li>{{ d | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
-            {%- endfor %}
-          </ul>
-          {%- endif %}
-        </div>
+        {%- if w.summary or w.details or w.links %}
+        <div class="resume-work-desc lang-ko">{% include resume-desc.html item=w %}</div>
         {%- endif %}
       </li>
       {%- endfor %}
     </ul>
+
+    {%- when "dated" %}
+    <ul class="resume-dated lang-ko">
+      {%- for d in section.items %}
+      <li>
+        <span class="resume-period">{{ d.period }}</span>
+        <span><strong>{{ d.title }}</strong>{% if d.org %} <span class="resume-org">· {{ d.org }}</span>{% endif %}</span>
+      </li>
+      {%- endfor %}
+    </ul>
+
+    {%- when "table" %}
+    <dl class="resume-table lang-ko">
+      {%- for row in section.items %}
+      <dt>{{ row.label }}</dt>
+      <dd>{{ row.value }}</dd>
+      {%- endfor %}
+    </dl>
+
+    {%- else %}
+    <ol class="resume-timeline">
+      {%- for item in section.items %}
+      <li class="resume-item">
+        <p class="resume-period">{{ item.period }}</p>
+        <div class="resume-body lang-ko">
+          <p class="resume-title"><strong>{{ item.title }}</strong>
+            {%- if item.org %} <span class="resume-org">· {{ item.org }}</span>{% endif %}
+            {%- if item.location %} <span class="resume-org">· {{ item.location }}</span>{% endif %}</p>
+          {%- if item.role %}<p class="resume-role">{{ item.role }}</p>{% endif %}
+          {% include resume-desc.html item=item %}
+        </div>
+      </li>
+      {%- endfor %}
+    </ol>
+
+    {%- endcase %}
   </section>
-  {%- endif %}
+    {%- endif -%}
+  {%- endfor %}
 
 </div>

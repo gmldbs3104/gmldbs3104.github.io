@@ -1,0 +1,21 @@
+{%- comment -%}
+  About 항목의 요약 · 세부 내용 · 링크. 사용법: {% include resume-desc.html item=item %}
+{%- endcomment -%}
+{%- assign it = include.item -%}
+{%- if it.summary %}
+<p class="resume-summary">{{ it.summary | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+{%- endif %}
+{%- if it.details %}
+<ul class="resume-details">
+  {%- for d in it.details %}
+  <li>{{ d | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
+  {%- endfor %}
+</ul>
+{%- endif %}
+{%- if it.links %}
+<p class="resume-links">
+  {%- for l in it.links %}
+  <a href="{{ l.url | relative_url }}"{% if l.url contains "://" %} target="_blank" rel="noopener"{% endif %}>{{ l.label }}</a>
+  {%- endfor %}
+</p>
+{%- endif %}
