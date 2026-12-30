@@ -1,5 +1,5 @@
 ---
-title: "[Farm System] Wivue 프로젝트 회고 및 개발 일지"
+title: "[Farm System] Wivue 프로젝트 소개 및 회고"
 date: 2025-08-18 15:48:34 +0900
 categories: [project]
 tags: ["FarmSystem2025"]
