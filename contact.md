@@ -12,15 +12,15 @@ description: "연락처 및 소셜 링크"
 
 <div class="contact-grid">
   <a class="contact-card" href="mailto:{{ site.author.email }}">
-    <h3>Email</h3>
+    <h3>{% include icon.html name="mail" %}Email</h3>
     <p>{{ site.author.email }}</p>
   </a>
   <a class="contact-card" href="https://github.com/{{ site.social.github }}" rel="me noopener">
-    <h3>GitHub</h3>
+    <h3>{% include icon.html name="github" %}GitHub</h3>
     <p>{{ site.social.github }}</p>
   </a>
   <a class="contact-card" href="https://www.linkedin.com/in/{{ site.social.linkedin }}/" rel="me noopener">
-    <h3>LinkedIn</h3>
+    <h3>{% include icon.html name="linkedin" %}LinkedIn</h3>
     <p>{{ site.author.name }}</p>
   </a>
 </div>
