@@ -135,6 +135,9 @@ sections:
         details:
           - "온습도·충격 실시간 모니터링과 NFC 태깅 기반 자동 보험금 청구 시스템 기획"
           - "생산자와 운송자 간 책임 소재 분쟁 해소 및 미청구 보상금 100% 수령을 목표로 한 스마트 컨트랙트 기반 물류 신뢰 생태계 설계"
+        links:
+          - label: "회고"
+            url: "/blog/2026/01/21/jejubaro_review/"
 
       - period: "2025.09 – 2025.12"
         title: "EHR-based In-Hospital Mortality Prediction using ClinicalBERT and TM-HGNN"
