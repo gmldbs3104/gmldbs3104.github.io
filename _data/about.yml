@@ -18,10 +18,10 @@
 # 사진: 비워 두면 이름 첫 글자로 대신합니다.
 photo: "/assets/images/profile.jpg"
 
-# 이름 아래 줄들
+# 이름 아래 줄들 (첫 줄은 파란색으로 나옵니다. **굵게** 사용 가능)
 headline:
   - "Undergraduate Student Researcher"
-  - "동국대학교 NOSLab"
+  - "동국대학교 **NOSLab**"
 
 sections:
   - title: "Education"

@@ -950,6 +950,7 @@ code, pre { font-family: var(--font-mono); font-size: 0.9em; }
 
 .resume-name { font-size: var(--fs-h1); margin: 0 0 var(--sp-2); }
 .resume-headline { margin: 0 0 var(--sp-4); color: var(--color-text); line-height: var(--lh-normal); }
+.resume-headline-role { color: var(--color-primary); }
 
 .resume-contact { margin: 0; padding: 0; list-style: none; font-size: var(--fs-sm); }
 .resume-contact li {
