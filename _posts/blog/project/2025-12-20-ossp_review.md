@@ -8,7 +8,7 @@ summary: "인공지능 모델을 처음 만들어본 3학년의 의료 AI 프로
 ---
 
 ### 기본 배경
-- 3학년 2학기 공개SW프로젝트(2025년), 5인 팀
+- 3학년 1학기 공개SW프로젝트(2025년), 5인 팀
 - 주제: ClinicalBERT와 TM-HGNN을 결합한 중환자실(ICU) 환자의 입원 중 사망 예측
 - 결과: 비교한 모델 중 가장 높은 성능(AUROC 0.901, AUPRC 0.605)
 - 코드: [2025-2-OSSP-2-team5-05 레포](https://github.com/gyeongliny/2025-2-OSSP-2-team5-05)
