@@ -58,6 +58,11 @@ sections:
       - period: "2024.07 – 2024.08"
         title: "제2회 융합대학연합학술제 Stem from [ ]"
         role: "수료"
+        links:
+          - label: "Figma"
+            url: "https://www.figma.com/proto/Acwga8ckzWI9uYleFtATDa/%EC%9C%B5%EB%8C%80%EC%97%B0%ED%95%A9%ED%95%99%EC%88%A0%EC%A0%9C-3%ED%8C%80?node-id=658-5509&t=Xzof6eqF6ppPH62Z-0&scaling=scale-down&content-scaling=fixed&page-id=342%3A974&starting-point-node-id=658%3A5509"
+          - label: "회고"
+            url: "/blog/2024/08/30/stem_from_review/"
 
       - period: "2023.10 – 2025.03"
         title: "AccessX Entertainment"
