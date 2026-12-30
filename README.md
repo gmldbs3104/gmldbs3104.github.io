@@ -100,6 +100,7 @@ tags: [React, JavaScript]  # 홈 화면 토픽 필터 대상
 paper_review: false        # true면 Paper Review 탭, false면 Blog 탭에 나옵니다
 summary: "카드에 보일 2~3줄 요약. 생략하면 본문 앞부분을 자동으로 씁니다."
 read_time: "6분"
+published: false           # 이 줄이 있으면 웹사이트에 올라가지 않습니다 (작성 중인 글 보관용)
 ---
 ```
 
