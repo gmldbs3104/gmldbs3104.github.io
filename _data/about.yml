@@ -70,6 +70,11 @@ sections:
           - "**Slash, Live in Korea** (2024.03) — 백스테이지 코디네이터 전담 통역, 무대·제작 부서 커뮤니케이션 지원"
           - "**Sam Smith, \"GLORIA the Tour\" Korea** (2023.10) — 공연 통역 및 의상 부서 지원"
 
+      - period: "2019 (한 학기)"
+        title: "SBS LA 지부"
+        location: "Los Angeles, CA, USA"
+        role: "인턴"
+
   - title: "Publications"
     type: list
     items:
@@ -182,6 +187,9 @@ sections:
       - period: "2023.12"
         title: "어드벤처디자인 경진대회 장려상"
         org: "동국대학교 공학교육혁신센터"
+      - period: "2019.04"
+        title: "President's Volunteer Service Award (Gold)"
+        org: "미국 대통령 자원봉사상"
 
   - title: "Activities"
     items:
