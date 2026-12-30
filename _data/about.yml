@@ -65,19 +65,6 @@ sections:
           - "정부 지원 현장실습 프로그램 선발, 공공데이터 분석 및 수집 기반 시스템 구축"
           - "맞춤 요양 시설 추천 서비스 **요양이** 개발 (Projects 참고)"
 
-      - period: "2024.07 – 2024.08"
-        title: "제2회 융합대학연합학술제 Stem from [ ]"
-        role: "5인 팀 · 서비스 기획, 와이어프레임"
-        details:
-          - "게임처럼 즐기는 AI 독서 플랫폼 **읽어바라** 기획"
-          - "서비스 이름과 캐릭터 제안, 홈·내 서재 와이어프레임 제작"
-          - "학술제 수료 (2024.08)"
-        links:
-          - label: "Figma"
-            url: "https://www.figma.com/proto/Acwga8ckzWI9uYleFtATDa/%EC%9C%B5%EB%8C%80%EC%97%B0%ED%95%A9%ED%95%99%EC%88%A0%EC%A0%9C-3%ED%8C%80?node-id=658-5509&t=Xzof6eqF6ppPH62Z-0&scaling=scale-down&content-scaling=fixed&page-id=342%3A974&starting-point-node-id=658%3A5509"
-          - label: "회고"
-            url: "/blog/2024/08/30/stem_from_review/"
-
       - period: "2023.10 – 2025.03"
         title: "AccessX Entertainment"
         role: "통역사 (프리랜서)"
@@ -226,6 +213,19 @@ sections:
         links:
           - label: "회고"
             url: "/blog/2024/12/02/algorithm_dna_review/"
+
+      - period: "2024.07 – 2024.08"
+        title: "읽어바라: 게임처럼 즐기는 AI 독서 플랫폼"
+        role: "제2회 융합대학연합학술제 · 5인 팀 · 서비스 기획, 와이어프레임"
+        details:
+          - "서비스 이름과 캐릭터 제안"
+          - "홈·내 서재 화면 와이어프레임 제작"
+          - "학술제 수료 (2024.08)"
+        links:
+          - label: "Figma"
+            url: "https://www.figma.com/proto/Acwga8ckzWI9uYleFtATDa/%EC%9C%B5%EB%8C%80%EC%97%B0%ED%95%A9%ED%95%99%EC%88%A0%EC%A0%9C-3%ED%8C%80?node-id=658-5509&t=Xzof6eqF6ppPH62Z-0&scaling=scale-down&content-scaling=fixed&page-id=342%3A974&starting-point-node-id=658%3A5509"
+          - label: "회고"
+            url: "/blog/2024/08/30/stem_from_review/"
 
       - period: "2024.07"
         title: "공사중: 공강시간에 질문을 던져주는 사색 웹 서비스"
