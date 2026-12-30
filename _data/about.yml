@@ -160,6 +160,9 @@ sections:
           - "VoiceOver 사용성 향상을 위한 시각장애인 전용 UI 개발"
           - "Figma를 사용한 앱 프로토타입 제작"
           - "특허 출원 (10-2025-0028145)"
+        links:
+          - label: "GitHub"
+            url: "https://github.com/CSID-DGU/2024-2-DES4025-Passengers-02"
 
   - title: "Awards & Honors"
     type: dated
@@ -228,6 +231,8 @@ sections:
     items:
       - label: "Programming"
         value: "Python, C"
+      - label: "Systems"
+        value: "Linux kernel, eBPF, FEMU"
       - label: "Backend"
         value: "FastAPI, AWS (S3, RDS)"
       - label: "Frontend"
