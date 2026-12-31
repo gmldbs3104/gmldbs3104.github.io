@@ -54,6 +54,16 @@ description: "Heeyun Ju — 운영체제 연구, 프론트엔드 개발, 통역"
     {%- comment -%} fold: true 인 항목은 섹션 맨 아래 토글 안에 접어 둡니다. {%- endcomment -%}
     {%- assign shown = section.items | where_exp: "i", "i.fold != true" -%}
     {%- assign folded = section.items | where_exp: "i", "i.fold == true" -%}
+    {%- if section.fold_style == "all" and folded.size > 0 %}
+    {%- comment -%} 제목 옆 버튼을 누르면 접힌 항목까지 원래 순서대로 전부 보여 줍니다. {%- endcomment %}
+    <details class="resume-all">
+      <summary><span class="resume-all-label">{{ section.fold_label | default: "전체 보기" }} <span class="resume-more-count">{{ section.items.size }}</span></span><span class="resume-all-close">접기</span></summary>
+      {% include resume-items.html items=section.items type=section.type %}
+    </details>
+    <div class="resume-shown">
+    {% include resume-items.html items=shown type=section.type %}
+    </div>
+    {%- else %}
     {%- if shown.size > 0 %}
     {% include resume-items.html items=shown type=section.type %}
     {%- endif %}
@@ -62,6 +72,7 @@ description: "Heeyun Ju — 운영체제 연구, 프론트엔드 개발, 통역"
       <summary>{{ section.fold_label | default: "더 보기" }} <span class="resume-more-count">{{ folded.size }}</span></summary>
       {% include resume-items.html items=folded type=section.type %}
     </details>
+    {%- endif %}
     {%- endif %}
   </section>
     {%- endif -%}

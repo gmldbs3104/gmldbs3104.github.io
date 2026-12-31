@@ -1059,6 +1059,39 @@ code, pre { font-family: var(--font-mono); font-size: 0.9em; }
 .resume-fold > summary { margin-left: var(--sp-5); }
 .resume-fold[open] > summary { margin-bottom: var(--sp-4); }
 
+/* 섹션 제목 오른쪽 "전체 보기" 버튼 (about.yml 의 fold_style: all) */
+.resume-section { position: relative; }
+.resume-all > summary {
+  position: absolute;
+  top: var(--sp-6);
+  right: 0;
+  height: calc(1.5rem * var(--lh-tight));   /* 섹션 제목 줄 높이에 맞춤 */
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+.resume-all > summary::-webkit-details-marker { display: none; }
+.resume-all-label,
+.resume-all-close {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: 0.125rem 0.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  color: var(--color-text-muted);
+  font-size: var(--fs-sm);
+}
+.resume-all > summary:hover .resume-all-label,
+.resume-all > summary:hover .resume-all-close { border-color: var(--color-primary); color: var(--color-primary); }
+.resume-all > summary:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; border-radius: var(--radius-pill); }
+.resume-all-close,
+.resume-all[open] .resume-all-label { display: none; }
+.resume-all[open] .resume-all-close { display: inline-flex; }
+.resume-all[open] ~ .resume-shown { display: none; }
+
 /* 역할 · 직함 줄 (제목 아래) */
 .resume-role {
   margin-top: var(--sp-1) !important;
@@ -1249,4 +1282,5 @@ code, pre { font-family: var(--font-mono); font-size: 0.9em; }
   .site-header, .sidebar, .site-footer, .topics, .hero-actions, .pagination { display: none; }
   body { color: #000; }
   .layout { display: block; }
+  .resume-all > summary { display: none; }   /* 인쇄 땐 전체 목록만 */
 }
