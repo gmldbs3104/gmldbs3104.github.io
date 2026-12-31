@@ -51,60 +51,18 @@ description: "Heeyun Ju — 운영체제 연구, 프론트엔드 개발, 통역"
   <section class="resume-section" aria-labelledby="{{ sid }}">
     <h2 class="resume-section-title" id="{{ sid }}">{{ section.title }}</h2>
 
-    {%- case section.type -%}
-
-    {%- when "list" %}
-    <ul class="resume-work">
-      {%- for w in section.items %}
-      <li class="resume-work-item">
-        <div class="resume-work-main lang-ko">
-          <p class="resume-title"><strong>{{ w.title }}</strong></p>
-          {%- if w.venue %}<p class="resume-venue">{{ w.venue }}</p>{% endif %}
-          {%- if w.authors %}<p class="resume-venue">{{ w.authors | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
-        </div>
-        {%- if w.kind %}<p class="resume-kind">{{ w.kind }}</p>{% endif %}
-        {%- if w.summary or w.details or w.links %}
-        <div class="resume-work-desc lang-ko">{% include resume-desc.html item=w %}</div>
-        {%- endif %}
-      </li>
-      {%- endfor %}
-    </ul>
-
-    {%- when "dated" %}
-    <ul class="resume-dated lang-ko">
-      {%- for d in section.items %}
-      <li>
-        <span class="resume-period">{{ d.period }}</span>
-        <span><strong>{{ d.title }}</strong>{% if d.org %} <span class="resume-org">· {{ d.org }}</span>{% endif %}</span>
-      </li>
-      {%- endfor %}
-    </ul>
-
-    {%- when "table" %}
-    <dl class="resume-table lang-ko">
-      {%- for row in section.items %}
-      <dt>{{ row.label }}</dt>
-      <dd>{{ row.value }}</dd>
-      {%- endfor %}
-    </dl>
-
-    {%- else %}
-    <ol class="resume-timeline">
-      {%- for item in section.items %}
-      <li class="resume-item">
-        <p class="resume-period">{{ item.period }}</p>
-        <div class="resume-body lang-ko">
-          <p class="resume-title"><strong>{{ item.title }}</strong>
-            {%- if item.org %} <span class="resume-org">· {{ item.org }}</span>{% endif %}
-            {%- if item.location %} <span class="resume-org">· {{ item.location }}</span>{% endif %}</p>
-          {%- if item.role %}<p class="resume-role">{{ item.role }}</p>{% endif %}
-          {% include resume-desc.html item=item %}
-        </div>
-      </li>
-      {%- endfor %}
-    </ol>
-
-    {%- endcase %}
+    {%- comment -%} fold: true 인 항목은 섹션 맨 아래 토글 안에 접어 둡니다. {%- endcomment -%}
+    {%- assign shown = section.items | where_exp: "i", "i.fold != true" -%}
+    {%- assign folded = section.items | where_exp: "i", "i.fold == true" -%}
+    {%- if shown.size > 0 %}
+    {% include resume-items.html items=shown type=section.type %}
+    {%- endif %}
+    {%- if folded.size > 0 %}
+    <details class="resume-more resume-fold{% if shown.size == 0 %} resume-fold--only{% endif %}">
+      <summary>{{ section.fold_label | default: "더 보기" }} <span class="resume-more-count">{{ folded.size }}</span></summary>
+      {% include resume-items.html items=folded type=section.type %}
+    </details>
+    {%- endif %}
   </section>
     {%- endif -%}
   {%- endfor %}

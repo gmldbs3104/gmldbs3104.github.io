@@ -1,0 +1,58 @@
+{%- comment -%}
+  About 섹션 하나의 항목 목록. 사용법: {% include resume-items.html items=list type=section.type %}
+  type: timeline(기본) · list(논문·특허) · dated(수상) · table(스킬·어학)
+{%- endcomment -%}
+{%- case include.type -%}
+
+{%- when "list" %}
+<ul class="resume-work">
+  {%- for w in include.items %}
+  <li class="resume-work-item">
+    <div class="resume-work-main lang-ko">
+      <p class="resume-title"><strong>{{ w.title }}</strong></p>
+      {%- if w.venue %}<p class="resume-venue">{{ w.venue }}</p>{% endif %}
+      {%- if w.authors %}<p class="resume-venue">{{ w.authors | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>{% endif %}
+    </div>
+    {%- if w.kind %}<p class="resume-kind">{{ w.kind }}</p>{% endif %}
+    {%- if w.summary or w.details or w.more or w.links %}
+    <div class="resume-work-desc lang-ko">{% include resume-desc.html item=w %}</div>
+    {%- endif %}
+  </li>
+  {%- endfor %}
+</ul>
+
+{%- when "dated" %}
+<ul class="resume-dated lang-ko">
+  {%- for d in include.items %}
+  <li>
+    <span class="resume-period">{{ d.period }}</span>
+    <span><strong>{{ d.title }}</strong>{% if d.org %} <span class="resume-org">· {{ d.org }}</span>{% endif %}</span>
+  </li>
+  {%- endfor %}
+</ul>
+
+{%- when "table" %}
+<dl class="resume-table lang-ko">
+  {%- for row in include.items %}
+  <dt>{{ row.label }}</dt>
+  <dd>{{ row.value }}</dd>
+  {%- endfor %}
+</dl>
+
+{%- else %}
+<ol class="resume-timeline">
+  {%- for item in include.items %}
+  <li class="resume-item">
+    <p class="resume-period">{{ item.period }}</p>
+    <div class="resume-body lang-ko">
+      <p class="resume-title"><strong>{{ item.title }}</strong>
+        {%- if item.org %} <span class="resume-org">· {{ item.org }}</span>{% endif %}
+        {%- if item.location %} <span class="resume-org">· {{ item.location }}</span>{% endif %}</p>
+      {%- if item.role %}<p class="resume-role">{{ item.role }}</p>{% endif %}
+      {% include resume-desc.html item=item %}
+    </div>
+  </li>
+  {%- endfor %}
+</ol>
+
+{%- endcase %}

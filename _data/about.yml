@@ -14,6 +14,8 @@
 #      period, title, org
 #  - table           : 왼쪽 이름 · 오른쪽 값 (스킬, 어학)
 #      label, value
+#  - 모든 type 공통 : 항목에 fold: true 를 달면 섹션 맨 아래 토글 안에 접어 둡니다.
+#      토글 이름은 섹션의 fold_label (기본 "더 보기"). 인쇄할 때는 토글이 모두 펼쳐집니다.
 #
 # 작성 규칙 (형식을 맞추기 위한 것)
 #  - 프로젝트 제목은 "이름: 설명", 수상 제목은 "대회 + 상 이름"
@@ -51,6 +53,7 @@ sections:
         location: "Torrance, CA, USA"
 
   - title: "Experience"
+    fold_label: "고등학교 재학 중 활동"
     items:
       - period: "2026.07 – 현재"
         title: "동국대학교 NOSLab"
@@ -80,6 +83,7 @@ sections:
           - "**Sam Smith, \"GLORIA the Tour\" Korea** (2023.10): 공연 통역 및 의상 부서 지원"
 
       - period: "2019.09 – 2019.12"
+        fold: true
         title: "SBS LA 지국"
         location: "Los Angeles, CA, USA"
         role: "인턴 (고등학교 재학 중)"
@@ -265,6 +269,7 @@ sections:
 
   - title: "Awards & Honors"
     type: dated
+    fold_label: "고등학교 재학 중 수상"
     items:
       - period: "2026.12"
         title: "종합설계 결과발표회 최우수상 (1등)"
@@ -289,6 +294,7 @@ sections:
         title: "어드벤처디자인 경진대회 장려상"
         org: "동국대학교 공학교육혁신센터"
       - period: "2019.04"
+        fold: true
         title: "미국 대통령 자원봉사상 (President's Volunteer Service Award, Gold)"
 
   - title: "Activities"

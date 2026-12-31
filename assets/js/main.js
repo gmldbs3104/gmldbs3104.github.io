@@ -30,6 +30,19 @@
     });
   }
 
+  /* ---------- 인쇄할 때 접힌 토글 모두 펼치기 ---------- */
+  var openedForPrint = [];
+  window.addEventListener('beforeprint', function () {
+    openedForPrint = Array.prototype.filter.call(
+      document.querySelectorAll('details:not([open])'),
+      function (d) { d.open = true; return true; }
+    );
+  });
+  window.addEventListener('afterprint', function () {
+    openedForPrint.forEach(function (d) { d.open = false; });
+    openedForPrint = [];
+  });
+
   /* ---------- 2. 검색 패널 토글 ---------- */
   var searchToggle = document.querySelector('[data-search-toggle]');
   var searchPanel = document.querySelector('[data-search-panel]');

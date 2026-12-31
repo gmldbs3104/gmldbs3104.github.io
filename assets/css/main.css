@@ -1053,6 +1053,12 @@ code, pre { font-family: var(--font-mono); font-size: 0.9em; }
 }
 .resume-more .resume-details { margin-top: var(--sp-2); }
 
+/* 섹션 맨 아래에 접어 둔 항목 (about.yml 의 fold: true) */
+.resume-fold { margin-top: var(--sp-5); }
+.resume-fold--only { margin-top: 0; }
+.resume-fold > summary { margin-left: var(--sp-5); }
+.resume-fold[open] > summary { margin-bottom: var(--sp-4); }
+
 /* 역할 · 직함 줄 (제목 아래) */
 .resume-role {
   margin-top: var(--sp-1) !important;
