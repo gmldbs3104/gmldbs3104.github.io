@@ -28,7 +28,7 @@ summary: "밤새서 만든 공강시간 질문 서비스, 공사중 개발기"
 | **나의 기록** | 그동안 쓴 답변을 모아보고 삭제한다 | O |
 | **추천** | 사색과 관련된 영화, 강의, 교내 명상공간을 추천한다 | X |
 
-![공사중 메인 화면](/assets/images/camputhon/camputhon_main.png)
+![공사중 메인 화면](/assets/images/blog/project/camputhon/camputhon_main.png)
 *메인 화면. 추천 칸에는 끝까지 "대충 설명들 + 사진들"이 남아 있었다.*
 
 ### 가장 신경 쓴 점: 학교의 느낌을 녹여내는 것
@@ -47,7 +47,7 @@ summary: "밤새서 만든 공강시간 질문 서비스, 공사중 개발기"
 ### 화면 설계와 프론트엔드
 화면 설계와 프론트엔드 개발은 거의 내가 맡았다. 로고는 다른 팀원이 만들었는데 안전모를 쓴 얼굴이 "공사중"이라는 이름과 잘 어울렸다.
 
-![오늘의 질문과 나의 기록 화면](/assets/images/camputhon/camputhon_question_record.png)
+![오늘의 질문과 나의 기록 화면](/assets/images/blog/project/camputhon/camputhon_question_record.png)
 *왼쪽이 오늘의 질문, 오른쪽이 나의 기록 화면이다.*
 
 커밋 기록을 보면 그날 밤이 그대로 남아 있다.

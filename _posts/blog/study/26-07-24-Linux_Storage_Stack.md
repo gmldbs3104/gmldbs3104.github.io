@@ -7,7 +7,7 @@ paper_review: false
 summary: "리눅스 커널에 대해 공부해봤습니다."
 ---
 
-![The Linux Storage Stack Diagram (Linux Kernel 6.18)](/assets/images/linux-storage-stack/linux-storage-stack-6.18.png)
+![The Linux Storage Stack Diagram (Linux Kernel 6.18)](/assets/images/blog/study/linux-storage-stack/linux-storage-stack-6.18.png)
 
 > 그림 출처: [The Linux Storage Stack Diagram](https://www.thomas-krenn.com/en/wiki/Linux_Storage_Stack_Diagram) (Werner Fischer, Thomas-Krenn), CC-BY-SA 4.0
 

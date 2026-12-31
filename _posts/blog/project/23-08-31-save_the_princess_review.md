@@ -19,7 +19,7 @@ summary: "1학년 여름방학에 처음 만들어본 3D 게임 feat. 팀 공주
 ### 어떤 게임인가
 주인공이 몬스터를 하나씩 쓰러뜨리고 공주를 구하러 가는 게임이다. 스테이지는 3개이고 마지막 보스를 잡으면 포탈이 열린다. 포탈로 들어가면 공주가 기다리고 있다.
 
-![공주를 구해 타이틀 화면](/assets/images/princess/princess_title.png)
+![공주를 구해 타이틀 화면](/assets/images/blog/project/princess/princess_title.png)
 *타이틀 화면. 로고도 직접 만들었다. 디자이너가 없을 때 생기는 참사*
 
 ### 게임 구성
@@ -33,10 +33,10 @@ summary: "1학년 여름방학에 처음 만들어본 3D 게임 feat. 팀 공주
 
 보스는 플레이어가 감지 범위 안에 들어오면 쫓아오고 가까워지면 여러 패턴으로 공격한다.
 
-![드래곤의 불 뿜기 공격](/assets/images/princess/princess_fire.gif)
+![드래곤의 불 뿜기 공격](/assets/images/blog/project/princess/princess_fire.gif)
 *Stage 3 보스의 불 뿜기 공격.*
 
-![드래곤의 메테오 공격](/assets/images/princess/princess_meteor.gif)
+![드래곤의 메테오 공격](/assets/images/blog/project/princess/princess_meteor.gif)
 *하늘로 날아올라서 메테오를 떨어뜨리기도 한다.*
 
 ### 기술 스택
@@ -51,7 +51,7 @@ summary: "1학년 여름방학에 처음 만들어본 3D 게임 feat. 팀 공주
 
 플레이어가 돌아다니는 스테이지의 배경을 꾸미고 게임에 들어가는 UI를 전체적으로 만들었다. 게임을 켜면 처음 보이는 타이틀부터 조작법, 레벨 선택 화면까지 내 손을 거쳤다.
 
-![레벨 선택과 조작법 화면](/assets/images/princess/princess_ui.png)
+![레벨 선택과 조작법 화면](/assets/images/blog/project/princess/princess_ui.png)
 *왼쪽이 레벨 선택, 오른쪽이 조작법 화면이다.*
 
 ## 3. 회고

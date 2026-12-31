@@ -15,7 +15,7 @@ summary: "귤 상자에 붙이는 라벨 하나로 책임 공방을 끝내보자
 
 과 공지방에 제주대학교와 교류하는 프로그램이 있다는 글이 올라왔다. 흥미로워 보여서 바로 신청했다. 팀은 뽑기로 정해져서 네 명의 학교도 학년도 전부 달랐다. 제주에서 지낸 이야기는 따로 쓰고 이 글에는 프로젝트 이야기만 정리해보려고 한다.
 
-![제주바로 표지](/assets/images/jejubaro/jejubaro_cover.png)
+![제주바로 표지](/assets/images/blog/project/jejubaro/jejubaro_cover.png)
 *발표자료 표지.*
 
 ## 1. 프로젝트 소개
@@ -28,7 +28,7 @@ summary: "귤 상자에 붙이는 라벨 하나로 책임 공방을 끝내보자
 
 **누구 말이 맞는지 증명할 데이터가 없다.** 이게 우리 팀이 정의한 문제였다.
 
-![문제 정의](/assets/images/jejubaro/jejubaro_problem.png)
+![문제 정의](/assets/images/blog/project/jejubaro/jejubaro_problem.png)
 *발표자료의 문제 정의 부분.*
 
 ### 핵심 아이디어
@@ -43,7 +43,7 @@ summary: "귤 상자에 붙이는 라벨 하나로 책임 공방을 끝내보자
 
 핵심은 상자에 붙이는 일회용 스마트 라벨이다. 온습도와 충격을 감지하는 센서, 저온에서도 버티는 종이 배터리, 누가 뜯었는지 알 수 있는 훼손 탐지 회로를 넣는 구성으로 설계했다.
 
-![스마트 라벨 구성](/assets/images/jejubaro/jejubaro_label.png)
+![스마트 라벨 구성](/assets/images/blog/project/jejubaro/jejubaro_label.png)
 *스마트 라벨의 구성과 데이터가 저장되는 과정.*
 
 아이디어를 기획하는 프로그램이라 실제로 라벨을 만들어보지는 않았다.

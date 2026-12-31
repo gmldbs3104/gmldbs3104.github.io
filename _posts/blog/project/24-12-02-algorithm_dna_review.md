@@ -41,7 +41,7 @@ DNA 염기서열은 A, C, G, T 네 글자로 된 아주 긴 문자열이다. 이
 #### 그래프로 바꿔서 길 찾기
 두 번째는 **De Bruijn Graph(DBG)** 를 쓰는 방식이다. 리드를 더 짧은 길이 k의 조각(k-mer)으로 자르고, 겹치는 조각끼리 연결해서 그래프를 만든다. 그러면 조각 맞추기가 **그래프에서 길 찾기** 문제로 바뀐다. 리드끼리 일일이 비교할 필요가 없어진다.
 
-![De Bruijn Graph 예시](/assets/images/dna/dna_dbg.png)
+![De Bruijn Graph 예시](/assets/images/blog/project/dna/dna_dbg.png)
 *ATGCGATGAC를 4글자씩 잘라 만든 그래프. 화살표를 번호 순서대로 모두 지나가면 원래 서열이 나온다.*
 
 길을 찾는 방법에 따라 다시 둘로 나뉜다.

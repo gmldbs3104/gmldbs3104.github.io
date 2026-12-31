@@ -35,7 +35,7 @@ summary: "인공지능 모델을 처음 만들어본 3학년의 의료 AI 프로
 | **TM-HGNN** | 노트 단위와 노트 종류 단위로 묶인 관계를 차례로 학습한다 |
 | **Classifier** | 환자 단위로 정보를 모아서 사망 여부를 예측한다 |
 
-![ClinicalBERT + TM-HGNN 구조](/assets/images/ossp/clinicalbert_tmhgnn.png)
+![ClinicalBERT + TM-HGNN 구조](/assets/images/blog/project/ossp/clinicalbert_tmhgnn.png)
 *ClinicalBERT + TM-HGNN 구조. 위쪽은 TM-HGNN 논문(Kim et al., ACL 2023)의 그림을 바탕으로 수정했다.*
 
 ### 결과
@@ -68,7 +68,7 @@ summary: "인공지능 모델을 처음 만들어본 3학년의 의료 AI 프로
 ### PCA 시각화
 모델 안에서 임베딩이 어떻게 변하는지 보려고 PCA로 시각화했다. 환자 기록 2개를 골라서 입력부터 마지막 Taxonomy Layer까지 네 단계의 임베딩을 2차원으로 그리고 ClinicalBERT와 Word2Vec을 비교했다.
 
-![Taxonomy Layer PCA](/assets/images/ossp/pca_taxonomy.png)
+![Taxonomy Layer PCA](/assets/images/blog/project/ossp/pca_taxonomy.png)
 *마지막 Taxonomy Layer의 임베딩. 왼쪽 두 개가 ClinicalBERT, 오른쪽 두 개가 Word2Vec이다. 색은 노트 종류를 나타낸다.*
 
 같은 구조를 통과했는데도 마지막 모양이 꽤 다르다. ClinicalBERT는 L자 모양으로 두 축을 따라 정렬됐고 Word2Vec은 V자나 삼각형에 가까운 모양으로 퍼졌다. 임베딩이 다르면 같은 하이퍼그래프를 거쳐도 다른 표현이 만들어진다는 걸 눈으로 볼 수 있었다. 다만 이 모양이 정확히 뭘 의미하는지 해석하는 건 또 다른 문제였다.

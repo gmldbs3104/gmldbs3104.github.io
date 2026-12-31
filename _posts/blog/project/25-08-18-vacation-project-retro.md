@@ -20,7 +20,7 @@ summary: "FarmSystem Union 2025 여름방학 프로젝트(Wivue)를 마치고 �
 
 ### 동작 방식
 
-![Wivue 플로우차트](/assets/images/wivue/wivue_flowchart.png)
+![Wivue 플로우차트](/assets/images/blog/project/wivue/wivue_flowchart.png)
 *측정부터 알림까지의 흐름.*
 
 | 단계 | 하는 일 |

@@ -53,7 +53,7 @@ summary: "코드 한 줄 없이 설계만 13주, 내 취향에 맞는 가장 경
 콘텐츠 정보는 TMDB API에서, 외부 평점은 Rotten Tomatoes에서, 요금제는 각 OTT 공식 사이트에서 가져오는 것으로 설계했다.
 
 ### 시스템 구조
-![시스템 아키텍처](/assets/images/ott/ott_architecture.png)
+![시스템 아키텍처](/assets/images/blog/project/ott/ott_architecture.png)
 *전체 시스템 구조. 가운데 DB를 중심으로 기능들이 연결된다. 실선은 기능으로 들어가는 흐름, 점선은 기능에서 DB로 가는 흐름이다.*
 
 DB는 사용자, 콘텐츠, 요금제, 플레이리스트 네 개로 나눴다.
@@ -70,16 +70,16 @@ DB는 사용자, 콘텐츠, 요금제, 플레이리스트 네 개로 나눴다.
 
 요구사항 명세에는 입력과 출력, 동작 순서뿐만 아니라 사전 조건과 사후 조건, 부작용까지 적는다. 예를 들어 작품명 검색은 "비슷한 제목을 찾는다"에서 끝나지 않는다. **유사도 = 0.7 × 문자 일치율 + 0.3 × (1 − 정규화된 편집 거리)** 로 계산해서 `Harry Poter`라고 잘못 쳐도 `Harry Potter`가 나와야 한다는 것까지 정해두었다.
 
-![유스케이스 다이어그램](/assets/images/ott/ott_usecase.png)
+![유스케이스 다이어그램](/assets/images/blog/project/ott/ott_usecase.png)
 *유스케이스 다이어그램 중 콘텐츠 탐색과 추천 부분.*
 
-![시퀀스 다이어그램](/assets/images/ott/ott_sequence.png)
+![시퀀스 다이어그램](/assets/images/blog/project/ott/ott_sequence.png)
 *OTT 구독 조합을 추천받을 때의 시퀀스 다이어그램.*
 
-![클래스 다이어그램](/assets/images/ott/ott_class.png)
+![클래스 다이어그램](/assets/images/blog/project/ott/ott_class.png)
 *클래스 다이어그램 중 추천 시스템 부분.*
 
 설계는 v0.1부터 v1.0까지 다섯 번에 걸쳐 다듬었다. 버전마다 피드백을 받고 기능별로 무엇을 고쳤는지 진도표에 기록했다.
 
-![프로젝트 진도표](/assets/images/ott/ott_progress.png)
+![프로젝트 진도표](/assets/images/blog/project/ott/ott_progress.png)
 *기능별 진도표. 초록색은 이상 없음, 파란색은 피드백 후 보충, 빨간색은 피드백 후 전면 수정이다.*

@@ -15,7 +15,7 @@ summary: "AI 손글씨 교정 플랫폼 프로젝트에서 백엔드를 맡으�
 
 7개월 동안 진행한 프로젝트라 정리할 게 꽤 많다. 프로젝트 소개와 백엔드에서 한 일 그리고 회고를 정리해보려고 한다.
 
-![AI 손글씨 교정 플랫폼 표지](/assets/images/hanium/cover.jpg)
+![AI 손글씨 교정 플랫폼 표지](/assets/images/blog/project/hanium/cover.jpg)
 
 ## 1. 프로젝트 소개
 
@@ -33,19 +33,19 @@ summary: "AI 손글씨 교정 플랫폼 프로젝트에서 백엔드를 맡으�
 
 두 파이프라인은 입력부터 분석까지 완전히 따로 동작하고 피드백 생성이랑 데이터 저장 단계에서만 합쳐지도록 설계했다. 분석 결과는 원본 위에 글자별 색상 박스(초록/빨강)로 표시된다. 쌓인 기록은 학습 대시보드에서 기간별·모드별 통계로 볼 수 있다.
 
-![유즈케이스 다이어그램](/assets/images/hanium/usecase.jpg)
+![유즈케이스 다이어그램](/assets/images/blog/project/hanium/usecase.jpg)
 *유즈케이스 다이어그램. 캔버스·이미지 파이프라인이 따로 흐르다가 피드백 생성과 저장 단계에서 만난다.*
 
 ### 서비스 구성
 클라이언트 → API 게이트웨이 → 분석 파이프라인 → 교정 피드백 → 저장/동기화 → 학습 대시보드 순서로 흘러가는 구조다.
 
-<p align="center"><img src="/assets/images/hanium/architecture.jpg" alt="서비스 구성도" width="480"></p>
+<p align="center"><img src="/assets/images/blog/project/hanium/architecture.jpg" alt="서비스 구성도" width="480"></p>
 
 *서비스 구성도 (제작설계서 기준)*
 
 ### 화면
-![화면 설계 1](/assets/images/hanium/screens-1.jpg)
-![화면 설계 2](/assets/images/hanium/screens-2.jpg)
+![화면 설계 1](/assets/images/blog/project/hanium/screens-1.jpg)
+![화면 설계 2](/assets/images/blog/project/hanium/screens-2.jpg)
 *로그인, 메인, 한 글자 연습, 문장 쓰기, 나의 분석(대시보드), 카메라 모드, 마이페이지*
 
 ### 기술 스택
@@ -59,7 +59,7 @@ summary: "AI 손글씨 교정 플랫폼 프로젝트에서 백엔드를 맡으�
 ### DB 설계
 개발을 시작하기 전에 ERD부터 직접 설계하였다. 유저·캔버스 세션·이미지 세션·분석 결과 테이블과 함께 표준 획순(`stroke_standards`)과 서체(`font_standards`) 같은 기준 데이터 테이블도 두었다.
 
-![ERD](/assets/images/hanium/erd.jpg)
+![ERD](/assets/images/blog/project/hanium/erd.jpg)
 *설계 단계의 ERD. 개발하면서 `item_scores` 컬럼 추가 등 일부가 바뀌었다.*
 
 ### 인증

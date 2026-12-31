@@ -33,7 +33,7 @@ summary: "주방용 저울을 뜯는 것부터 시작한 첫 하드웨어 프로
 
 남은 자리는 한 명이 들어오면 하나 줄고 식사 시간을 25분으로 잡아서 그만큼 지나면 다시 하나 늘어난다.
 
-![동작 흐름](/assets/images/cafeteria/cafeteria_flow.png)
+![동작 흐름](/assets/images/blog/project/cafeteria/cafeteria_flow.png)
 *센서부터 앱까지의 흐름. 시연에서는 25분을 기다릴 수 없어서 15초로 줄였다.*
 
 ### 결과
@@ -52,7 +52,7 @@ summary: "주방용 저울을 뜯는 것부터 시작한 첫 하드웨어 프로
 
 무게는 5번 재서 평균을 낸다. 이전보다 식판 무게만큼 줄어들면 숫자 5를 보내고 앱은 이 신호를 받아서 자리를 하나 뺀다.
 
-![무게 센서 회로](/assets/images/cafeteria/cafeteria_weight_sensor.png)
+![무게 센서 회로](/assets/images/blog/project/cafeteria/cafeteria_weight_sensor.png)
 *완성한 무게 센서.*
 
 ### 특허 명세서와 발표자료

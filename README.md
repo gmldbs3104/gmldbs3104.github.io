@@ -120,26 +120,32 @@ published: false           # 이 줄이 있으면 웹사이트에 올라가지 �
 
 ### 이미지 넣기
 
-이미지는 `assets/images/` 아래에 글마다 폴더를 하나씩 만들어 넣습니다.
+이미지 폴더는 `_posts/`와 같은 구조로 둡니다. 글이 있는 폴더와 같은 경로 아래에 글마다 폴더를 하나씩 만들어 넣습니다.
 
 ```
-assets/images/
-└── capstone/
-    ├── arch.png
-    └── demo.jpg
+_posts/                          assets/images/
+├── blog/                        ├── blog/
+│   ├── info/                    │   ├── info/
+│   ├── news/                    │   ├── news/
+│   ├── project/                 │   ├── project/
+│   │   └── 26-12-14-capstone…   │   │   └── capstone/
+│   │                            │   │       ├── arch.png
+│   │                            │   │       └── demo.jpg
+│   └── study/                   │   └── study/
+└── papers/                      └── papers/
 ```
 
 **캡션이 필요 없을 때** — 일반 마크다운
 
 ```markdown
-![시스템 구조도](/assets/images/capstone/arch.png)
+![시스템 구조도](/assets/images/blog/project/capstone/arch.png)
 ```
 
 **캡션·크기를 지정할 때** — `figure.html` include
 
 ```liquid
-{% include figure.html src="capstone/arch.png" alt="시스템 구조도" caption="그림 1. 전체 구조" %}
-{% include figure.html src="capstone/demo.jpg" caption="데모 화면" width="480px" %}
+{% include figure.html src="blog/project/capstone/arch.png" alt="시스템 구조도" caption="그림 1. 전체 구조" %}
+{% include figure.html src="blog/project/capstone/demo.jpg" caption="데모 화면" width="480px" %}
 ```
 
 | 매개변수 | 설명 |

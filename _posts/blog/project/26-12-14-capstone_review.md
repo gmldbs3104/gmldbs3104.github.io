@@ -31,7 +31,7 @@ summary: "스토리지만 하던 학부연구생의 비전 프로젝트 도전�
 | **R1 · Inlier Gate** | inlier가 15개 미만이면 "모름"으로 보고 매칭을 버린다. 대신 이동량(VIO)으로 추측한 위치를 쓴다 |
 | **R4 · Neighbor Recovery** | "모름"이 이어지면 주변 블록에서 위치를 다시 찾아본다 |
 
-![Trone 항법 비교](/assets/images/capstone/nav_demo.gif)
+![Trone 항법 비교](/assets/images/blog/project/capstone/nav_demo.gif)
 *실제 비행 949 m 구간 예시. 최종 오차는 Trone 17 m, VIO-only 83 m, 기존 모델(Bearing-UAV) 104 m.*
 
 ### 결과
@@ -63,7 +63,7 @@ UAV-VisLoc 데이터의 1 km 연속 항법 92구간에서 구간 끝 오차가 4
 
 여기서 정답 블록을 직접 줘도 결과가 거의 똑같다는 걸 확인했다. 덕분에 **오류는 블록을 잘못 골라서가 아니라 맞는 블록 안에서 매칭이 틀려서 생긴다**는 결론을 낼 수 있었다. 그 후 3×3 재탐색에 더 엄격한 기준(inlier ≥ 20)을 걸어서 피해를 막았다. 이 설정이 최종 버전의 R4가 되었다. 나중에 확인해보니 R4는 이동 센서 오차가 클 때 확실히 도움이 되는 보조 장치였다.
 
-![R4 복구 예시](/assets/images/capstone/r4_demo.gif)
+![R4 복구 예시](/assets/images/blog/project/capstone/r4_demo.gif)
 *R4가 결과를 바꾼 구간 예시. R1만 쓰면 98 m, R4를 더하면 7 m.*
 
 ### UAV-VisLoc 데이터 가공과 기존 모델 비교

@@ -25,12 +25,12 @@ summary: "헐떡고개 칼로리 보고서, 2,400줄짜리 파이썬 코드, 항
 ### 밤 11시의 실험
 실험 방법은 단순하다. 애플워치를 차고 직접 올라갔다. 친구랑 밤에 학교를 계속 돌아다니면서 충무로역 1번 출구와 동대입구역 6번 출구에서 각각 팔정도까지 걸었다.
 
-![애플워치 기록](/assets/images/freshman/freshman_watch.png)
+![애플워치 기록](/assets/images/blog/project/freshman/freshman_watch.png)
 *왼쪽이 충무로역, 오른쪽이 동대입구역에서 출발한 기록. 밤 10시 34분과 11시 19분에 올라갔다.*
 
 경사도는 구글어스에 같은 경로를 그려서 구했다. 여기에 걸은 속도와 시간, 체중을 넣으면 산소 소비량으로 칼로리를 계산할 수 있다.
 
-![구글어스로 구한 고도 그래프](/assets/images/freshman/freshman_elevation.png)
+![구글어스로 구한 고도 그래프](/assets/images/blog/project/freshman/freshman_elevation.png)
 *구글어스로 구한 두 경로의 고도. 위가 동대입구역, 아래가 충무로역이다.*
 
 ### 결과
@@ -68,13 +68,13 @@ summary: "헐떡고개 칼로리 보고서, 2,400줄짜리 파이썬 코드, 항
 
 나는 팀원 관리와 주요업무 관리, 그리고 예외 처리를 맡았다.
 
-![콘솔에 출력한 간트차트](/assets/images/freshman/freshman_gantt.png)
+![콘솔에 출력한 간트차트](/assets/images/blog/project/freshman/freshman_gantt.png)
 *print()로 한 칸씩 찍어낸 간트차트.*
 
 ### 깃을 모르던 시절의 협업
 이때는 셋 다 깃을 몰랐다. 그래서 코드를 파일로 주고받고 고칠 내용은 메모장에 적어서 보냈다.
 
-![주고받은 파일들](/assets/images/freshman/freshman_files.png)
+![주고받은 파일들](/assets/images/blog/project/freshman/freshman_files.png)
 *실제로 주고받은 파일들. 최종본 이름은 "융기프 최종!"이다.*
 
 누가 어디를 고쳤는지 알려면 메모장을 열어서 하나씩 확인해야 했다. 각자 고친 코드를 하나로 합치는 것도 전부 손으로 했다. 정말 **완전 애먹었다.** 지금이라면 커밋 하나, PR 하나로 끝날 일이다.

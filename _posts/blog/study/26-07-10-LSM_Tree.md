@@ -15,7 +15,7 @@ summary: "삽입이 많은 환경에서 디스크 I/O를 줄이는 LSM-Tree의 �
 
 ## Two Component LSM-Tree (기본형)
 
-![Two Component LSM-Tree](/assets/images/lsm-tree/lsm-two-component.png)
+![Two Component LSM-Tree](/assets/images/blog/study/lsm-tree/lsm-two-component.png)
 
 - 메모리에 위치한 **C0 tree**
     - 모든 삽입 및 삭제가 먼저 반영됨
@@ -38,7 +38,7 @@ summary: "삽입이 많은 환경에서 디스크 I/O를 줄이는 LSM-Tree의 �
 
 - C0의 데이터를 디스크에 있는 C1으로 merge하는 과정
 
-![Rolling Merge](/assets/images/lsm-tree/lsm-rolling-merge.png)
+![Rolling Merge](/assets/images/blog/study/lsm-tree/lsm-rolling-merge.png)
 
 1. C1 트리의 leaf 노드들을 multi-page block 단위로 메모리에 읽어들임
 
