@@ -114,6 +114,7 @@ sections:
           - "캡스톤디자인 프로젝트 **VOISK**의 결과물 (Projects 참고)"
 
   - title: "Projects"
+    fold_label: "그 외 프로젝트"
     items:
       - period: "2026.09 – 2026.12"
         title: "Trone: 신뢰도 기반 GPS-Free 드론 위치추정 및 항법"
@@ -153,6 +154,7 @@ sections:
             url: "/blog/2026/01/21/jejubaro_review/"
 
       - period: "2025.09 – 2025.12"
+        fold: true
         title: "ICU 사망 예측: ClinicalBERT와 TM-HGNN을 결합한 입원 중 사망 예측 모델"
         role: "공개SW프로젝트 · 5인 팀 · 모델 구현, 시각화"
         details:
@@ -166,6 +168,7 @@ sections:
             url: "/blog/2025/12/20/ossp_review/"
 
       - period: "2025.09 – 2025.11"
+        fold: true
         title: "OTT 구독 최적화: 취향 분석 기반 구독 조합 추천 서비스 설계"
         role: "소프트웨어공학 · 4인 팀 · 팀장"
         details:
@@ -176,6 +179,7 @@ sections:
             url: "/blog/2025/11/25/software_engineering_review/"
 
       - period: "2025.07 – 2025.08"
+        fold: true
         title: "Wivue: AI 기반 와이파이 장애 진단 및 대응 지원 시스템"
         role: "Farm System Union · 5인 팀 · PM, 백엔드"
         details:
@@ -191,6 +195,7 @@ sections:
             url: "/blog/2025/08/18/vacation-project-retro/"
 
       - period: "2025.07 – 2025.08"
+        fold: true
         title: "요양이: 공공데이터를 활용한 AI 기반 맞춤 요양 시설 추천 서비스"
         role: "한전MCS(주) 인턴 · 프론트엔드"
         details:
@@ -199,6 +204,7 @@ sections:
           - "고령층과 보호자가 따라가기 쉬운 추천 흐름 설계"
 
       - period: "2024.09 – 2025.03"
+        fold: true
         title: "VOISK: 시각장애인을 위한 NFC 통신 기반 모바일 주문 및 키오스크 연계 시스템"
         role: "기업사회맞춤형캡스톤디자인 · 5인 팀 · UI 디자인"
         details:
@@ -212,6 +218,7 @@ sections:
             url: "/blog/2026/12/10/voisk_review/"
 
       - period: "2024.09 – 2024.12"
+        fold: true
         title: "DNA 염기서열 재구성: 5가지 알고리즘 구현 및 비교"
         role: "알고리즘 · 4인 팀"
         details:
@@ -222,6 +229,7 @@ sections:
             url: "/blog/2024/12/02/algorithm_dna_review/"
 
       - period: "2024.07 – 2024.08"
+        fold: true
         title: "읽어바라: 게임처럼 즐기는 AI 독서 플랫폼"
         role: "제2회 융합대학연합학술제 · 5인 팀 · 서비스 기획, 와이어프레임"
         details:
@@ -235,6 +243,7 @@ sections:
             url: "/blog/2024/08/30/stem_from_review/"
 
       - period: "2024.07"
+        fold: true
         title: "공사중: 공강시간에 질문을 던져주는 사색 웹 서비스"
         role: "교내 해커톤 Camputhon · 5인 팀 · 프론트엔드"
         details:
@@ -258,6 +267,7 @@ sections:
             url: "/blog/2023/12/17/adventure_design_review/"
 
       - period: "2023.07 – 2023.08"
+        fold: true
         title: "공주를 구해!: Unity 3D 액션 게임"
         role: "여름방학 스터디 · 5인 팀 · 배경, UI, 로고"
         details:
