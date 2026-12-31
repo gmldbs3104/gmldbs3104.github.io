@@ -6,7 +6,8 @@
 #
 # 섹션 type
 #  - timeline (기본) : 왼쪽 기간 · 오른쪽 내용, 점과 세로선으로 이어짐
-#      period, title, org, location, role, summary, details[], links[{label, url}]
+#      period, title, org, location, role, summary, details[], more_label, more[], links[{label, url}]
+#      more[] 는 처음엔 접혀 있고 more_label(기본 "자세히 보기")을 누르면 펼쳐집니다.
 #  - list            : 제목은 왼쪽 · 종류는 오른쪽 (논문, 특허)
 #      title, kind, venue, authors, summary, details[], links[]
 #  - dated           : 한 줄짜리 기간 · 제목 · 기관 (수상)
@@ -70,6 +71,8 @@ sections:
         role: "통역사 (프리랜서)"
         details:
           - "내한 공연 현장 통역 및 스태프 리에종 (리허설·로드인·부서별 통역, 아티스트 호스피탈리티)"
+        more_label: "참여 공연"
+        more:
           - "**Hans Zimmer Live in Korea** (2025.05): 밴드 및 VIP 전담 통역, 호스피탈리티와 센딩 운영 지원"
           - "**JENNIE, \"The Ruby Experience\"** (2025.03): 영상 감독 전담 통역, 비주얼 디렉션 팀과 한국 제작진 사이 실시간 중계"
           - "**Royal Classical Ballet 한국 투어** (2024.12): 2주 투어 일정 통역, 단원 응급실 동행 및 의료 통역"

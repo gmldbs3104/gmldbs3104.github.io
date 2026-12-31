@@ -12,6 +12,16 @@
   {%- endfor %}
 </ul>
 {%- endif %}
+{%- if it.more %}
+<details class="resume-more">
+  <summary>{{ it.more_label | default: "자세히 보기" }} <span class="resume-more-count">{{ it.more.size }}</span></summary>
+  <ul class="resume-details">
+    {%- for d in it.more %}
+    <li>{{ d | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
+    {%- endfor %}
+  </ul>
+</details>
+{%- endif %}
 {%- if it.links %}
 <p class="resume-links">
   {%- for l in it.links %}

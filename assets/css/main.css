@@ -1018,6 +1018,41 @@ code, pre { font-family: var(--font-mono); font-size: 0.9em; }
 }
 .resume-details li + li { margin-top: var(--sp-1); }
 
+/* 눌러서 펼치는 세부 목록 (about.yml 의 more) */
+.resume-more { margin-top: var(--sp-2); }
+.resume-more > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  cursor: pointer;
+  list-style: none;
+  color: var(--color-text-muted);
+  font-size: var(--fs-sm);
+  user-select: none;
+}
+.resume-more > summary::-webkit-details-marker { display: none; }
+.resume-more > summary::before {
+  content: "";
+  width: 0.4em;
+  height: 0.4em;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform 0.15s ease;
+}
+.resume-more[open] > summary::before { transform: rotate(45deg); }
+.resume-more > summary:hover { color: var(--color-primary); }
+.resume-more > summary:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; border-radius: 2px; }
+.resume-more-count {
+  padding: 0 0.45rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-primary-soft);
+  color: var(--color-primary-deep);
+  font-size: var(--fs-xs);
+  font-variant-numeric: tabular-nums;
+}
+.resume-more .resume-details { margin-top: var(--sp-2); }
+
 /* 역할 · 직함 줄 (제목 아래) */
 .resume-role {
   margin-top: var(--sp-1) !important;
